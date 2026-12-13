@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE version SYSTEM "../../../lib/pkp/dtd/pluginVersion.dtd">
+
+<!--
+  * plugins/generic/articleRankings/version.xml
+  *
+  * Article Rankings — generic plugin for OJS 3.4 and 3.5.
+  * Copyright (c) 2026 OJS Services (ojs-services.com)
+  * Distributed under the GNU GPL v3. For full terms see the file LICENSE.
+  -->
+<version>
+	<application>articleRankings</application>
+	<type>plugins.generic</type>
+	<release>2.0.0.4</release>
+	<date>2026-12-14</date>
+	<lazy-load>1</lazy-load>
+	<class>ArticleRankingsPlugin</class>
+	<compatibility application="ojs2">
+		<version>3.4.0.x</version>
+		<version>3.5.0.x</version>
+	</compatibility>
+</version>

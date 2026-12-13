@@ -1,0 +1,366 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Article Rankings\n"
+"Last-Translator: OJS Services\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.articleRankings.displayName"
+msgstr "Article Rankings (Makale Sıralamaları)"
+
+msgid "plugins.generic.articleRankings.description"
+msgstr "Derginin en çok okunan, en çok indirilen ve hızla yükselen makalelerini dönem, bölüm, sayı ve dil filtreleriyle gösteren bir sayfa; beş görünüm ve isteğe bağlı kenar bloğu. Sonuçlar önbellekte tutulur, cron gerekmez."
+
+msgid "plugins.generic.articleRankings.menuTitle"
+msgstr "Makale Sıralamaları"
+
+msgid "plugins.generic.articleRankings.defaultTitle"
+msgstr "En Çok Okunan Makaleler"
+
+msgid "plugins.generic.articleRankings.navMenuItem.title"
+msgstr "Makale Sıralamaları"
+
+msgid "plugins.generic.articleRankings.navMenuItem.description"
+msgstr "En çok okunan, en çok indirilen ve yükselen makaleler sayfasına bağlantı."
+
+msgid "plugins.generic.articleRankings.building"
+msgstr "Sıralamalar hazırlanıyor. Lütfen birkaç saniye sonra sayfayı yenileyin."
+
+msgid "plugins.generic.articleRankings.empty"
+msgstr "Bu seçim için henüz kullanım kaydı yok."
+
+msgid "plugins.generic.articleRankings.etAl"
+msgstr "vd."
+
+msgid "plugins.generic.articleRankings.tabs.label"
+msgstr "Sıralama türü"
+
+msgid "plugins.generic.articleRankings.filters.label"
+msgstr "Filtreler"
+
+msgid "plugins.generic.articleRankings.tab.read"
+msgstr "En çok okunan"
+
+msgid "plugins.generic.articleRankings.tab.download"
+msgstr "En çok indirilen"
+
+msgid "plugins.generic.articleRankings.tab.total"
+msgstr "Toplam"
+
+msgid "plugins.generic.articleRankings.tab.rising"
+msgstr "Hızla yükselen"
+
+msgid "plugins.generic.articleRankings.unit.read"
+msgstr "okunma"
+
+msgid "plugins.generic.articleRankings.unit.download"
+msgstr "indirme"
+
+msgid "plugins.generic.articleRankings.unit.total"
+msgstr "okunma ve indirme"
+
+msgid "plugins.generic.articleRankings.unit.rising"
+msgstr "son 30 günde"
+
+msgid "plugins.generic.articleRankings.col.rank"
+msgstr "Sıra"
+
+msgid "plugins.generic.articleRankings.col.article"
+msgstr "Makale"
+
+msgid "plugins.generic.articleRankings.col.issue"
+msgstr "Sayı"
+
+msgid "plugins.generic.articleRankings.col.trend"
+msgstr "Son 12 ay"
+
+msgid "plugins.generic.articleRankings.col.value.read"
+msgstr "Okunma"
+
+msgid "plugins.generic.articleRankings.col.value.download"
+msgstr "İndirme"
+
+msgid "plugins.generic.articleRankings.col.value.total"
+msgstr "Toplam"
+
+msgid "plugins.generic.articleRankings.col.value.rising"
+msgstr "Son 30 gün"
+
+msgid "plugins.generic.articleRankings.period.month"
+msgstr "Bu ay"
+
+msgid "plugins.generic.articleRankings.period.d30"
+msgstr "Son 30 gün"
+
+msgid "plugins.generic.articleRankings.period.year"
+msgstr "Bu yıl ({$year})"
+
+msgid "plugins.generic.articleRankings.period.lastyear"
+msgstr "Geçen yıl ({$year})"
+
+msgid "plugins.generic.articleRankings.period.all"
+msgstr "Tüm zamanlar"
+
+msgid "plugins.generic.articleRankings.period.risingWindow"
+msgstr "Son 30 gün, önceki 30 güne göre"
+
+msgid "plugins.generic.articleRankings.filter.period"
+msgstr "Dönem"
+
+msgid "plugins.generic.articleRankings.filter.section"
+msgstr "Bölüm"
+
+msgid "plugins.generic.articleRankings.filter.allSections"
+msgstr "Tüm bölümler"
+
+msgid "plugins.generic.articleRankings.filter.pub"
+msgstr "Yayın yılı / sayı"
+
+msgid "plugins.generic.articleRankings.filter.lang"
+msgstr "Dil"
+
+msgid "plugins.generic.articleRankings.filter.all"
+msgstr "Tümü"
+
+msgid "plugins.generic.articleRankings.filter.apply"
+msgstr "Uygula"
+
+msgid "plugins.generic.articleRankings.filter.reset"
+msgstr "Filtreleri temizle"
+
+msgid "plugins.generic.articleRankings.note"
+msgstr "Sayılar, derginin kaydettiği özet sayfası görüntüleme ve dosya indirme sayılarıdır; tekil okur sayısı değildir."
+
+msgid "plugins.generic.articleRankings.note.updated"
+msgstr "Son güncelleme: {$date}."
+
+msgid "plugins.generic.articleRankings.note.rising"
+msgstr "Hızla yükselen: son 30 gündeki okunma ve indirme toplamının önceki 30 güne göre artışı."
+
+msgid "plugins.generic.articleRankings.note.bars"
+msgstr "Çubuğun koyu kısmı özet görüntüleme, açık kısmı dosya indirme sayısıdır."
+
+msgid "plugins.generic.articleRankings.note.movement"
+msgstr "Oklar, önceki döneme göre sıra değişimini gösterir."
+
+msgid "plugins.generic.articleRankings.split"
+msgstr "{$views} okunma · {$downloads} indirme"
+
+msgid "plugins.generic.articleRankings.legend.views"
+msgstr "Okunma"
+
+msgid "plugins.generic.articleRankings.legend.downloads"
+msgstr "İndirme"
+
+msgid "plugins.generic.articleRankings.growth.title"
+msgstr "Son 30 günün önceki 30 güne göre değişimi"
+
+msgid "plugins.generic.articleRankings.growth.sr.up"
+msgstr "Artış:"
+
+msgid "plugins.generic.articleRankings.growth.sr.down"
+msgstr "Azalış:"
+
+msgid "plugins.generic.articleRankings.growth.sr.same"
+msgstr "Değişim yok:"
+
+msgid "plugins.generic.articleRankings.growth.sr.new"
+msgstr "Önceki 30 günde kullanım yoktu:"
+
+msgid "plugins.generic.articleRankings.move.new"
+msgstr "YENİ"
+
+msgid "plugins.generic.articleRankings.move.newLabel"
+msgstr "Bu listeye yeni girdi"
+
+msgid "plugins.generic.articleRankings.move.upLabel"
+msgstr "{$places} sıra yükseldi"
+
+msgid "plugins.generic.articleRankings.move.downLabel"
+msgstr "{$places} sıra düştü"
+
+msgid "plugins.generic.articleRankings.move.sameLabel"
+msgstr "Sırası değişmedi"
+
+msgid "plugins.generic.articleRankings.block.displayName"
+msgstr "Makale Sıralamaları"
+
+msgid "plugins.generic.articleRankings.block.description"
+msgstr "Bir sıralamanın ilk makaleleri ve sayfanın tamamına bağlantı."
+
+msgid "plugins.generic.articleRankings.block.seeAll"
+msgstr "Tümünü gör"
+
+msgid "plugins.generic.articleRankings.view.table"
+msgstr "Sıralama tablosu"
+
+msgid "plugins.generic.articleRankings.view.podium"
+msgstr "Podyum ve liste"
+
+msgid "plugins.generic.articleRankings.view.cards"
+msgstr "Kart ızgarası"
+
+msgid "plugins.generic.articleRankings.view.bars"
+msgstr "Çubuk grafik"
+
+msgid "plugins.generic.articleRankings.view.editorial"
+msgstr "Editoryal liste"
+
+msgid "plugins.generic.articleRankings.look.colorful"
+msgstr "Renkli (varsayılan)"
+
+msgid "plugins.generic.articleRankings.look.plain"
+msgstr "Tema uyumlu (sade)"
+
+msgid "plugins.generic.articleRankings.look.help"
+msgstr "Sade: saydam zemin, ince çerçeve ve temanın kendi metin rengi. Açık ve koyu temalara uyar."
+
+msgid "plugins.generic.articleRankings.accent.theme"
+msgstr "Temanın bağlantı rengini kullan"
+
+msgid "plugins.generic.articleRankings.accent.custom"
+msgstr "Özel renk"
+
+msgid "plugins.generic.articleRankings.manage.link"
+msgstr "Bu sayfayı yönet"
+
+msgid "plugins.generic.articleRankings.manage.lead"
+msgstr "Sıralama sayfasının görünümünü ve neleri listeleyeceğini seçin. Önizleme her ayar değişikliğinde güncellenir; Kaydet'e basana kadar hiçbir şey kaydedilmez."
+
+msgid "plugins.generic.articleRankings.manage.openPublic"
+msgstr "Herkese açık sayfayı aç"
+
+msgid "plugins.generic.articleRankings.manage.rebuild"
+msgstr "Önbelleği şimdi yenile"
+
+msgid "plugins.generic.articleRankings.manage.status"
+msgstr "Son yenileme: {$updated} · kullanımı olan {$articles} makale · {$ms} ms'de hazırlandı · sonraki yenileme {$next} sonrasında."
+
+msgid "plugins.generic.articleRankings.manage.view"
+msgstr "Görünüm"
+
+msgid "plugins.generic.articleRankings.manage.look"
+msgstr "Renk modu"
+
+msgid "plugins.generic.articleRankings.manage.accent"
+msgstr "Vurgu rengi"
+
+msgid "plugins.generic.articleRankings.manage.list"
+msgstr "Liste"
+
+msgid "plugins.generic.articleRankings.manage.listLength"
+msgstr "Listedeki makale sayısı"
+
+msgid "plugins.generic.articleRankings.manage.tabs"
+msgstr "Gösterilen sekmeler"
+
+msgid "plugins.generic.articleRankings.manage.defaultTab"
+msgstr "İlk açılan sekme"
+
+msgid "plugins.generic.articleRankings.manage.defaultPeriod"
+msgstr "İlk açılan dönem"
+
+msgid "plugins.generic.articleRankings.manage.showFilters"
+msgstr "Bölüm, yayın yılı / sayı ve dil filtrelerini göster"
+
+msgid "plugins.generic.articleRankings.manage.pageTitle"
+msgstr "Sayfa başlığı"
+
+msgid "plugins.generic.articleRankings.manage.menu"
+msgstr "Gezinti menüsü"
+
+msgid "plugins.generic.articleRankings.manage.autoMenu"
+msgstr "Birincil menüye bağlantı ekle"
+
+msgid "plugins.generic.articleRankings.manage.autoMenu.help"
+msgstr "Açarsanız bağlantı birincil menünün sonuna bir kez eklenir. \"Makale Sıralamaları\" menü öğesi türü Gezinti Menüleri'nde her zaman hazırdır."
+
+msgid "plugins.generic.articleRankings.manage.menuPresent"
+msgstr "Birincil menüde bu sayfaya bağlantı var."
+
+msgid "plugins.generic.articleRankings.manage.menuAbsent"
+msgstr "Birincil menüde bu sayfaya henüz bağlantı yok."
+
+msgid "plugins.generic.articleRankings.manage.menusLink"
+msgstr "Gezinti menülerine git"
+
+msgid "plugins.generic.articleRankings.manage.cache"
+msgstr "Önbellek"
+
+msgid "plugins.generic.articleRankings.manage.cacheHours"
+msgstr "Sıralamaları yenileme aralığı"
+
+msgid "plugins.generic.articleRankings.manage.hours"
+msgstr "{$hours} saat"
+
+msgid "plugins.generic.articleRankings.manage.cache.help"
+msgstr "Sıralamalar önbellekten okunur. Bu süre dolunca sonraki ziyaretçi yine önbellekteki listeyi görür; önbellek o istekten sonra yenilenir. Cron gerekmez."
+
+msgid "plugins.generic.articleRankings.manage.block"
+msgstr "Kenar bloğu"
+
+msgid "plugins.generic.articleRankings.manage.blockTab"
+msgstr "Sıralama"
+
+msgid "plugins.generic.articleRankings.manage.blockPeriod"
+msgstr "Dönem"
+
+msgid "plugins.generic.articleRankings.manage.blockCount"
+msgstr "Makale sayısı (3–10)"
+
+msgid "plugins.generic.articleRankings.manage.block.help"
+msgstr "Göstermek için \"Makale Sıralamaları\" bloğunu kenar çubuğuna yerleştirin."
+
+msgid "plugins.generic.articleRankings.manage.sidebarLink"
+msgstr "Kenar çubuğu ayarları"
+
+msgid "plugins.generic.articleRankings.manage.preview"
+msgstr "Önizleme"
+
+msgid "plugins.generic.articleRankings.manage.previewTab"
+msgstr "Sekme"
+
+msgid "plugins.generic.articleRankings.manage.preview.help"
+msgstr "Önizleme yönetim panelinin renklerini kullanır; herkese açık sayfa yazı tipini ve renkleri temanızdan alır."
+
+msgid "plugins.generic.articleRankings.manage.saved"
+msgstr "Makale Sıralamaları ayarları kaydedildi."
+
+msgid "plugins.generic.articleRankings.manage.rebuilt"
+msgstr "Önbellek yenilendi: kullanımı olan {$articles} makale, {$ms} ms."
+
+msgid "plugins.generic.articleRankings.manage.rebuildNotStarted"
+msgstr "Yenileme başlamadı. Biraz sonra \"Önbelleği şimdi yenile\" düğmesine yeniden basın."
+
+msgid "plugins.generic.articleRankings.manage.previewWidth"
+msgstr "Genişlik"
+
+msgid "plugins.generic.articleRankings.manage.previewDesktop"
+msgstr "Masaüstü (1000 px)"
+
+msgid "plugins.generic.articleRankings.manage.previewPhone"
+msgstr "Telefon (375 px)"
+
+msgid "plugins.generic.articleRankings.unavailable"
+msgstr "Sıralamalar şu anda gösterilemiyor. Lütfen daha sonra yeniden deneyin."
+
+msgid "plugins.generic.articleRankings.manage.running"
+msgstr "Önbellek yenileniyor (başlangıç: {$started}). Bittiğinde sayfa yeni rakamları gösterecek."
+
+msgid "plugins.generic.articleRankings.manage.failed"
+msgstr "Son yenileme başarısız oldu ({$date}): {$reason} Sayfa varsa önceki rakamları göstermeyi sürdürür. Sonraki otomatik deneme: {$next}. \"Önbelleği şimdi yenile\" hemen yeniden dener."
+
+msgid "plugins.generic.articleRankings.manage.failed.unfinished"
+msgstr "yenileme bitmeden durduruldu; bunu çoğunlukla sunucunun PHP süre ya da bellek sınırı yapar."
+
+msgid "plugins.generic.articleRankings.manage.failed.timeLimit"
+msgstr "yenileme PHP süre sınırına ({$seconds} saniye) yaklaşınca kendini durdurdu. Barındırma firmanızdan max_execution_time değerini artırmasını isteyin ya da sunucu daha az yoğunken yeniden deneyin."
+
+msgid "plugins.generic.articleRankings.manage.statusUnknown"
+msgstr "Yenilemenin durumu burada okunamadı. Görmek için bu sayfayı yenileyin."
+
+msgid "plugins.generic.articleRankings.manage.previewError"
+msgstr "Önizleme yüklenemedi. Oturumunuz kapanmış olabilir: bu sayfayı yenileyin."

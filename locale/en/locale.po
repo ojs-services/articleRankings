@@ -1,0 +1,366 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Article Rankings\n"
+"Last-Translator: OJS Services\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.articleRankings.displayName"
+msgstr "Article Rankings"
+
+msgid "plugins.generic.articleRankings.description"
+msgstr "A page listing the journal's most read, most downloaded and fastest rising articles, with period, section, issue and language filters, five layouts and an optional sidebar block. Results are cached; no cron job is needed."
+
+msgid "plugins.generic.articleRankings.menuTitle"
+msgstr "Article Rankings"
+
+msgid "plugins.generic.articleRankings.defaultTitle"
+msgstr "Most Read Articles"
+
+msgid "plugins.generic.articleRankings.navMenuItem.title"
+msgstr "Article Rankings"
+
+msgid "plugins.generic.articleRankings.navMenuItem.description"
+msgstr "Link to the page of most read, most downloaded and rising articles."
+
+msgid "plugins.generic.articleRankings.building"
+msgstr "The rankings are being prepared. Please reload the page in a few seconds."
+
+msgid "plugins.generic.articleRankings.empty"
+msgstr "No usage has been recorded for this selection yet."
+
+msgid "plugins.generic.articleRankings.etAl"
+msgstr "et al."
+
+msgid "plugins.generic.articleRankings.tabs.label"
+msgstr "Ranking type"
+
+msgid "plugins.generic.articleRankings.filters.label"
+msgstr "Filters"
+
+msgid "plugins.generic.articleRankings.tab.read"
+msgstr "Most read"
+
+msgid "plugins.generic.articleRankings.tab.download"
+msgstr "Most downloaded"
+
+msgid "plugins.generic.articleRankings.tab.total"
+msgstr "Total"
+
+msgid "plugins.generic.articleRankings.tab.rising"
+msgstr "Rising"
+
+msgid "plugins.generic.articleRankings.unit.read"
+msgstr "views"
+
+msgid "plugins.generic.articleRankings.unit.download"
+msgstr "downloads"
+
+msgid "plugins.generic.articleRankings.unit.total"
+msgstr "views and downloads"
+
+msgid "plugins.generic.articleRankings.unit.rising"
+msgstr "in the last 30 days"
+
+msgid "plugins.generic.articleRankings.col.rank"
+msgstr "Rank"
+
+msgid "plugins.generic.articleRankings.col.article"
+msgstr "Article"
+
+msgid "plugins.generic.articleRankings.col.issue"
+msgstr "Issue"
+
+msgid "plugins.generic.articleRankings.col.trend"
+msgstr "Last 12 months"
+
+msgid "plugins.generic.articleRankings.col.value.read"
+msgstr "Views"
+
+msgid "plugins.generic.articleRankings.col.value.download"
+msgstr "Downloads"
+
+msgid "plugins.generic.articleRankings.col.value.total"
+msgstr "Total"
+
+msgid "plugins.generic.articleRankings.col.value.rising"
+msgstr "Last 30 days"
+
+msgid "plugins.generic.articleRankings.period.month"
+msgstr "This month"
+
+msgid "plugins.generic.articleRankings.period.d30"
+msgstr "Last 30 days"
+
+msgid "plugins.generic.articleRankings.period.year"
+msgstr "This year ({$year})"
+
+msgid "plugins.generic.articleRankings.period.lastyear"
+msgstr "Last year ({$year})"
+
+msgid "plugins.generic.articleRankings.period.all"
+msgstr "All time"
+
+msgid "plugins.generic.articleRankings.period.risingWindow"
+msgstr "Last 30 days compared with the 30 days before"
+
+msgid "plugins.generic.articleRankings.filter.period"
+msgstr "Period"
+
+msgid "plugins.generic.articleRankings.filter.section"
+msgstr "Section"
+
+msgid "plugins.generic.articleRankings.filter.allSections"
+msgstr "All sections"
+
+msgid "plugins.generic.articleRankings.filter.pub"
+msgstr "Year / issue"
+
+msgid "plugins.generic.articleRankings.filter.lang"
+msgstr "Language"
+
+msgid "plugins.generic.articleRankings.filter.all"
+msgstr "All"
+
+msgid "plugins.generic.articleRankings.filter.apply"
+msgstr "Apply"
+
+msgid "plugins.generic.articleRankings.filter.reset"
+msgstr "Clear filters"
+
+msgid "plugins.generic.articleRankings.note"
+msgstr "Counts are abstract page views and file downloads recorded by the journal; they are not numbers of unique readers."
+
+msgid "plugins.generic.articleRankings.note.updated"
+msgstr "Last updated: {$date}."
+
+msgid "plugins.generic.articleRankings.note.rising"
+msgstr "Rising: the increase in views and downloads over the last 30 days compared with the 30 days before."
+
+msgid "plugins.generic.articleRankings.note.bars"
+msgstr "The dark part of each bar is abstract views, the light part file downloads."
+
+msgid "plugins.generic.articleRankings.note.movement"
+msgstr "Arrows show the change of rank against the previous period."
+
+msgid "plugins.generic.articleRankings.split"
+msgstr "{$views} views · {$downloads} downloads"
+
+msgid "plugins.generic.articleRankings.legend.views"
+msgstr "Views"
+
+msgid "plugins.generic.articleRankings.legend.downloads"
+msgstr "Downloads"
+
+msgid "plugins.generic.articleRankings.growth.title"
+msgstr "Change over the last 30 days compared with the 30 days before"
+
+msgid "plugins.generic.articleRankings.growth.sr.up"
+msgstr "Increase:"
+
+msgid "plugins.generic.articleRankings.growth.sr.down"
+msgstr "Decrease:"
+
+msgid "plugins.generic.articleRankings.growth.sr.same"
+msgstr "No change:"
+
+msgid "plugins.generic.articleRankings.growth.sr.new"
+msgstr "No usage in the 30 days before:"
+
+msgid "plugins.generic.articleRankings.move.new"
+msgstr "NEW"
+
+msgid "plugins.generic.articleRankings.move.newLabel"
+msgstr "New in this list"
+
+msgid "plugins.generic.articleRankings.move.upLabel"
+msgstr "Up {$places} places"
+
+msgid "plugins.generic.articleRankings.move.downLabel"
+msgstr "Down {$places} places"
+
+msgid "plugins.generic.articleRankings.move.sameLabel"
+msgstr "Same place"
+
+msgid "plugins.generic.articleRankings.block.displayName"
+msgstr "Article Rankings"
+
+msgid "plugins.generic.articleRankings.block.description"
+msgstr "The first articles of one ranking, with a link to the full page."
+
+msgid "plugins.generic.articleRankings.block.seeAll"
+msgstr "See all"
+
+msgid "plugins.generic.articleRankings.view.table"
+msgstr "Ranking table"
+
+msgid "plugins.generic.articleRankings.view.podium"
+msgstr "Podium and list"
+
+msgid "plugins.generic.articleRankings.view.cards"
+msgstr "Card grid"
+
+msgid "plugins.generic.articleRankings.view.bars"
+msgstr "Bar chart"
+
+msgid "plugins.generic.articleRankings.view.editorial"
+msgstr "Editorial top list"
+
+msgid "plugins.generic.articleRankings.look.colorful"
+msgstr "Colourful (default)"
+
+msgid "plugins.generic.articleRankings.look.plain"
+msgstr "Theme-matched (plain)"
+
+msgid "plugins.generic.articleRankings.look.help"
+msgstr "Plain: transparent background, thin frames and the theme's own text colour. It suits light and dark themes."
+
+msgid "plugins.generic.articleRankings.accent.theme"
+msgstr "Use the theme's link colour"
+
+msgid "plugins.generic.articleRankings.accent.custom"
+msgstr "Custom colour"
+
+msgid "plugins.generic.articleRankings.manage.link"
+msgstr "Manage this page"
+
+msgid "plugins.generic.articleRankings.manage.lead"
+msgstr "Choose how the ranking page looks and what it lists. The preview updates as you change a setting; nothing is saved until you press Save."
+
+msgid "plugins.generic.articleRankings.manage.openPublic"
+msgstr "Open the public page"
+
+msgid "plugins.generic.articleRankings.manage.rebuild"
+msgstr "Refresh the cache now"
+
+msgid "plugins.generic.articleRankings.manage.status"
+msgstr "Last refreshed: {$updated} · {$articles} articles with usage · built in {$ms} ms · next refresh after {$next}."
+
+msgid "plugins.generic.articleRankings.manage.view"
+msgstr "Layout"
+
+msgid "plugins.generic.articleRankings.manage.look"
+msgstr "Colour mode"
+
+msgid "plugins.generic.articleRankings.manage.accent"
+msgstr "Accent colour"
+
+msgid "plugins.generic.articleRankings.manage.list"
+msgstr "List"
+
+msgid "plugins.generic.articleRankings.manage.listLength"
+msgstr "Articles per list"
+
+msgid "plugins.generic.articleRankings.manage.tabs"
+msgstr "Tabs shown"
+
+msgid "plugins.generic.articleRankings.manage.defaultTab"
+msgstr "Tab shown first"
+
+msgid "plugins.generic.articleRankings.manage.defaultPeriod"
+msgstr "Period shown first"
+
+msgid "plugins.generic.articleRankings.manage.showFilters"
+msgstr "Show the section, year / issue and language filters"
+
+msgid "plugins.generic.articleRankings.manage.pageTitle"
+msgstr "Page title"
+
+msgid "plugins.generic.articleRankings.manage.menu"
+msgstr "Navigation menu"
+
+msgid "plugins.generic.articleRankings.manage.autoMenu"
+msgstr "Add a link to the primary menu"
+
+msgid "plugins.generic.articleRankings.manage.autoMenu.help"
+msgstr "If you switch this on, the link is added once to the end of the primary menu. The menu item type \"Article Rankings\" is always available in Navigation Menus."
+
+msgid "plugins.generic.articleRankings.manage.menuPresent"
+msgstr "The primary menu has a link to this page."
+
+msgid "plugins.generic.articleRankings.manage.menuAbsent"
+msgstr "The primary menu has no link to this page yet."
+
+msgid "plugins.generic.articleRankings.manage.menusLink"
+msgstr "Go to Navigation Menus"
+
+msgid "plugins.generic.articleRankings.manage.cache"
+msgstr "Cache"
+
+msgid "plugins.generic.articleRankings.manage.cacheHours"
+msgstr "Refresh the rankings every"
+
+msgid "plugins.generic.articleRankings.manage.hours"
+msgstr "{$hours} h"
+
+msgid "plugins.generic.articleRankings.manage.cache.help"
+msgstr "Rankings are read from a cache. After this time the next visitor still sees the cached list and the cache is refreshed after that request. No cron job is needed."
+
+msgid "plugins.generic.articleRankings.manage.block"
+msgstr "Sidebar block"
+
+msgid "plugins.generic.articleRankings.manage.blockTab"
+msgstr "Ranking"
+
+msgid "plugins.generic.articleRankings.manage.blockPeriod"
+msgstr "Period"
+
+msgid "plugins.generic.articleRankings.manage.blockCount"
+msgstr "Articles (3–10)"
+
+msgid "plugins.generic.articleRankings.manage.block.help"
+msgstr "Place the \"Article Rankings\" block in the sidebar to show it."
+
+msgid "plugins.generic.articleRankings.manage.sidebarLink"
+msgstr "Sidebar settings"
+
+msgid "plugins.generic.articleRankings.manage.preview"
+msgstr "Preview"
+
+msgid "plugins.generic.articleRankings.manage.previewTab"
+msgstr "Tab"
+
+msgid "plugins.generic.articleRankings.manage.preview.help"
+msgstr "The preview uses the management colours; the public page takes fonts and colours from your theme."
+
+msgid "plugins.generic.articleRankings.manage.saved"
+msgstr "Article Rankings settings saved."
+
+msgid "plugins.generic.articleRankings.manage.rebuilt"
+msgstr "Cache refreshed: {$articles} articles with usage, {$ms} ms."
+
+msgid "plugins.generic.articleRankings.manage.rebuildNotStarted"
+msgstr "The refresh did not start. Try \"Refresh the cache now\" again in a moment."
+
+msgid "plugins.generic.articleRankings.manage.previewWidth"
+msgstr "Width"
+
+msgid "plugins.generic.articleRankings.manage.previewDesktop"
+msgstr "Desktop (1000 px)"
+
+msgid "plugins.generic.articleRankings.manage.previewPhone"
+msgstr "Phone (375 px)"
+
+msgid "plugins.generic.articleRankings.unavailable"
+msgstr "The rankings are not available at the moment. Please try again later."
+
+msgid "plugins.generic.articleRankings.manage.running"
+msgstr "The cache is being refreshed (started {$started}). The page will show the new figures when it ends."
+
+msgid "plugins.generic.articleRankings.manage.failed"
+msgstr "The last refresh did not succeed ({$date}): {$reason} The page keeps showing the previous figures, if any. Next automatic attempt: {$next}. \"Refresh the cache now\" tries again at once."
+
+msgid "plugins.generic.articleRankings.manage.failed.unfinished"
+msgstr "it was stopped before it finished, usually by the PHP time or memory limit of the server."
+
+msgid "plugins.generic.articleRankings.manage.failed.timeLimit"
+msgstr "it stopped itself shortly before the PHP time limit ({$seconds} seconds). Ask your host to raise max_execution_time, or try again when the server is less busy."
+
+msgid "plugins.generic.articleRankings.manage.statusUnknown"
+msgstr "The state of the refresh could not be read here. Reload this page to see it."
+
+msgid "plugins.generic.articleRankings.manage.previewError"
+msgstr "The preview could not be loaded. Your session may have ended: reload this page."
