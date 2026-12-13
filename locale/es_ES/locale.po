@@ -1,0 +1,366 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Article Rankings\n"
+"Last-Translator: OJS Services\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.articleRankings.displayName"
+msgstr "Article Rankings (Clasificación de artículos)"
+
+msgid "plugins.generic.articleRankings.description"
+msgstr "Una página con los artículos más leídos, más descargados y en ascenso de la revista, con filtros de periodo, sección, número e idioma, cinco diseños y un bloque lateral opcional. Los resultados se guardan en caché; no hace falta cron."
+
+msgid "plugins.generic.articleRankings.menuTitle"
+msgstr "Clasificación de artículos"
+
+msgid "plugins.generic.articleRankings.defaultTitle"
+msgstr "Artículos más leídos"
+
+msgid "plugins.generic.articleRankings.navMenuItem.title"
+msgstr "Clasificación de artículos"
+
+msgid "plugins.generic.articleRankings.navMenuItem.description"
+msgstr "Enlace a la página de artículos más leídos, más descargados y en ascenso."
+
+msgid "plugins.generic.articleRankings.building"
+msgstr "Se están preparando las clasificaciones. Vuelva a cargar la página en unos segundos."
+
+msgid "plugins.generic.articleRankings.empty"
+msgstr "Todavía no hay uso registrado para esta selección."
+
+msgid "plugins.generic.articleRankings.etAl"
+msgstr "et al."
+
+msgid "plugins.generic.articleRankings.tabs.label"
+msgstr "Tipo de clasificación"
+
+msgid "plugins.generic.articleRankings.filters.label"
+msgstr "Filtros"
+
+msgid "plugins.generic.articleRankings.tab.read"
+msgstr "Más leídos"
+
+msgid "plugins.generic.articleRankings.tab.download"
+msgstr "Más descargados"
+
+msgid "plugins.generic.articleRankings.tab.total"
+msgstr "Total"
+
+msgid "plugins.generic.articleRankings.tab.rising"
+msgstr "En ascenso"
+
+msgid "plugins.generic.articleRankings.unit.read"
+msgstr "lecturas"
+
+msgid "plugins.generic.articleRankings.unit.download"
+msgstr "descargas"
+
+msgid "plugins.generic.articleRankings.unit.total"
+msgstr "lecturas y descargas"
+
+msgid "plugins.generic.articleRankings.unit.rising"
+msgstr "en los últimos 30 días"
+
+msgid "plugins.generic.articleRankings.col.rank"
+msgstr "Puesto"
+
+msgid "plugins.generic.articleRankings.col.article"
+msgstr "Artículo"
+
+msgid "plugins.generic.articleRankings.col.issue"
+msgstr "Número"
+
+msgid "plugins.generic.articleRankings.col.trend"
+msgstr "Últimos 12 meses"
+
+msgid "plugins.generic.articleRankings.col.value.read"
+msgstr "Lecturas"
+
+msgid "plugins.generic.articleRankings.col.value.download"
+msgstr "Descargas"
+
+msgid "plugins.generic.articleRankings.col.value.total"
+msgstr "Total"
+
+msgid "plugins.generic.articleRankings.col.value.rising"
+msgstr "Últimos 30 días"
+
+msgid "plugins.generic.articleRankings.period.month"
+msgstr "Este mes"
+
+msgid "plugins.generic.articleRankings.period.d30"
+msgstr "Últimos 30 días"
+
+msgid "plugins.generic.articleRankings.period.year"
+msgstr "Este año ({$year})"
+
+msgid "plugins.generic.articleRankings.period.lastyear"
+msgstr "Año pasado ({$year})"
+
+msgid "plugins.generic.articleRankings.period.all"
+msgstr "Desde siempre"
+
+msgid "plugins.generic.articleRankings.period.risingWindow"
+msgstr "Últimos 30 días frente a los 30 anteriores"
+
+msgid "plugins.generic.articleRankings.filter.period"
+msgstr "Periodo"
+
+msgid "plugins.generic.articleRankings.filter.section"
+msgstr "Sección"
+
+msgid "plugins.generic.articleRankings.filter.allSections"
+msgstr "Todas las secciones"
+
+msgid "plugins.generic.articleRankings.filter.pub"
+msgstr "Año / número"
+
+msgid "plugins.generic.articleRankings.filter.lang"
+msgstr "Idioma"
+
+msgid "plugins.generic.articleRankings.filter.all"
+msgstr "Todos"
+
+msgid "plugins.generic.articleRankings.filter.apply"
+msgstr "Aplicar"
+
+msgid "plugins.generic.articleRankings.filter.reset"
+msgstr "Quitar filtros"
+
+msgid "plugins.generic.articleRankings.note"
+msgstr "Las cifras son visitas a la página del resumen y descargas de archivos registradas por la revista; no son números de lectores únicos."
+
+msgid "plugins.generic.articleRankings.note.updated"
+msgstr "Última actualización: {$date}."
+
+msgid "plugins.generic.articleRankings.note.rising"
+msgstr "En ascenso: aumento de lecturas y descargas en los últimos 30 días frente a los 30 días anteriores."
+
+msgid "plugins.generic.articleRankings.note.bars"
+msgstr "La parte oscura de cada barra son visitas al resumen; la parte clara, descargas de archivos."
+
+msgid "plugins.generic.articleRankings.note.movement"
+msgstr "Las flechas indican el cambio de puesto respecto al periodo anterior."
+
+msgid "plugins.generic.articleRankings.split"
+msgstr "{$views} lecturas · {$downloads} descargas"
+
+msgid "plugins.generic.articleRankings.legend.views"
+msgstr "Lecturas"
+
+msgid "plugins.generic.articleRankings.legend.downloads"
+msgstr "Descargas"
+
+msgid "plugins.generic.articleRankings.growth.title"
+msgstr "Cambio de los últimos 30 días frente a los 30 anteriores"
+
+msgid "plugins.generic.articleRankings.growth.sr.up"
+msgstr "Aumento:"
+
+msgid "plugins.generic.articleRankings.growth.sr.down"
+msgstr "Descenso:"
+
+msgid "plugins.generic.articleRankings.growth.sr.same"
+msgstr "Sin cambios:"
+
+msgid "plugins.generic.articleRankings.growth.sr.new"
+msgstr "Sin uso en los 30 días anteriores:"
+
+msgid "plugins.generic.articleRankings.move.new"
+msgstr "NUEVO"
+
+msgid "plugins.generic.articleRankings.move.newLabel"
+msgstr "Nuevo en esta lista"
+
+msgid "plugins.generic.articleRankings.move.upLabel"
+msgstr "Sube {$places} puestos"
+
+msgid "plugins.generic.articleRankings.move.downLabel"
+msgstr "Baja {$places} puestos"
+
+msgid "plugins.generic.articleRankings.move.sameLabel"
+msgstr "Mismo puesto"
+
+msgid "plugins.generic.articleRankings.block.displayName"
+msgstr "Clasificación de artículos"
+
+msgid "plugins.generic.articleRankings.block.description"
+msgstr "Los primeros artículos de una clasificación, con enlace a la página completa."
+
+msgid "plugins.generic.articleRankings.block.seeAll"
+msgstr "Ver todos"
+
+msgid "plugins.generic.articleRankings.view.table"
+msgstr "Tabla de clasificación"
+
+msgid "plugins.generic.articleRankings.view.podium"
+msgstr "Podio y lista"
+
+msgid "plugins.generic.articleRankings.view.cards"
+msgstr "Cuadrícula de tarjetas"
+
+msgid "plugins.generic.articleRankings.view.bars"
+msgstr "Gráfico de barras"
+
+msgid "plugins.generic.articleRankings.view.editorial"
+msgstr "Lista editorial"
+
+msgid "plugins.generic.articleRankings.look.colorful"
+msgstr "Colorido (predeterminado)"
+
+msgid "plugins.generic.articleRankings.look.plain"
+msgstr "Acorde al tema (sencillo)"
+
+msgid "plugins.generic.articleRankings.look.help"
+msgstr "Sencillo: fondo transparente, marcos finos y el color de texto del propio tema. Funciona con temas claros y oscuros."
+
+msgid "plugins.generic.articleRankings.accent.theme"
+msgstr "Usar el color de enlace del tema"
+
+msgid "plugins.generic.articleRankings.accent.custom"
+msgstr "Color personalizado"
+
+msgid "plugins.generic.articleRankings.manage.link"
+msgstr "Gestionar esta página"
+
+msgid "plugins.generic.articleRankings.manage.lead"
+msgstr "Elija el aspecto de la página de clasificación y lo que muestra. La vista previa se actualiza al cambiar un ajuste; nada se guarda hasta que pulse Guardar."
+
+msgid "plugins.generic.articleRankings.manage.openPublic"
+msgstr "Abrir la página pública"
+
+msgid "plugins.generic.articleRankings.manage.rebuild"
+msgstr "Actualizar la caché ahora"
+
+msgid "plugins.generic.articleRankings.manage.status"
+msgstr "Última actualización: {$updated} · {$articles} artículos con uso · preparada en {$ms} ms · próxima actualización después de {$next}."
+
+msgid "plugins.generic.articleRankings.manage.view"
+msgstr "Diseño"
+
+msgid "plugins.generic.articleRankings.manage.look"
+msgstr "Modo de color"
+
+msgid "plugins.generic.articleRankings.manage.accent"
+msgstr "Color de acento"
+
+msgid "plugins.generic.articleRankings.manage.list"
+msgstr "Lista"
+
+msgid "plugins.generic.articleRankings.manage.listLength"
+msgstr "Artículos por lista"
+
+msgid "plugins.generic.articleRankings.manage.tabs"
+msgstr "Pestañas visibles"
+
+msgid "plugins.generic.articleRankings.manage.defaultTab"
+msgstr "Pestaña inicial"
+
+msgid "plugins.generic.articleRankings.manage.defaultPeriod"
+msgstr "Periodo inicial"
+
+msgid "plugins.generic.articleRankings.manage.showFilters"
+msgstr "Mostrar los filtros de sección, año / número e idioma"
+
+msgid "plugins.generic.articleRankings.manage.pageTitle"
+msgstr "Título de la página"
+
+msgid "plugins.generic.articleRankings.manage.menu"
+msgstr "Menú de navegación"
+
+msgid "plugins.generic.articleRankings.manage.autoMenu"
+msgstr "Añadir un enlace al menú principal"
+
+msgid "plugins.generic.articleRankings.manage.autoMenu.help"
+msgstr "Si lo activa, el enlace se añade una sola vez al final del menú principal. El tipo de elemento \"Clasificación de artículos\" está siempre disponible en Menús de navegación."
+
+msgid "plugins.generic.articleRankings.manage.menuPresent"
+msgstr "El menú principal tiene un enlace a esta página."
+
+msgid "plugins.generic.articleRankings.manage.menuAbsent"
+msgstr "El menú principal todavía no tiene un enlace a esta página."
+
+msgid "plugins.generic.articleRankings.manage.menusLink"
+msgstr "Ir a Menús de navegación"
+
+msgid "plugins.generic.articleRankings.manage.cache"
+msgstr "Caché"
+
+msgid "plugins.generic.articleRankings.manage.cacheHours"
+msgstr "Actualizar las clasificaciones cada"
+
+msgid "plugins.generic.articleRankings.manage.hours"
+msgstr "{$hours} h"
+
+msgid "plugins.generic.articleRankings.manage.cache.help"
+msgstr "Las clasificaciones se leen de una caché. Pasado este tiempo, el siguiente visitante sigue viendo la lista guardada y la caché se actualiza después de esa petición. No hace falta cron."
+
+msgid "plugins.generic.articleRankings.manage.block"
+msgstr "Bloque lateral"
+
+msgid "plugins.generic.articleRankings.manage.blockTab"
+msgstr "Clasificación"
+
+msgid "plugins.generic.articleRankings.manage.blockPeriod"
+msgstr "Periodo"
+
+msgid "plugins.generic.articleRankings.manage.blockCount"
+msgstr "Artículos (3–10)"
+
+msgid "plugins.generic.articleRankings.manage.block.help"
+msgstr "Coloque el bloque \"Clasificación de artículos\" en la barra lateral para mostrarlo."
+
+msgid "plugins.generic.articleRankings.manage.sidebarLink"
+msgstr "Ajustes de la barra lateral"
+
+msgid "plugins.generic.articleRankings.manage.preview"
+msgstr "Vista previa"
+
+msgid "plugins.generic.articleRankings.manage.previewTab"
+msgstr "Pestaña"
+
+msgid "plugins.generic.articleRankings.manage.preview.help"
+msgstr "La vista previa usa los colores del panel de gestión; la página pública toma las fuentes y los colores de su tema."
+
+msgid "plugins.generic.articleRankings.manage.saved"
+msgstr "Ajustes de Clasificación de artículos guardados."
+
+msgid "plugins.generic.articleRankings.manage.rebuilt"
+msgstr "Caché actualizada: {$articles} artículos con uso, {$ms} ms."
+
+msgid "plugins.generic.articleRankings.manage.rebuildNotStarted"
+msgstr "La actualización no se inició. Vuelva a pulsar \"Actualizar la caché ahora\" en un momento."
+
+msgid "plugins.generic.articleRankings.manage.previewWidth"
+msgstr "Ancho"
+
+msgid "plugins.generic.articleRankings.manage.previewDesktop"
+msgstr "Escritorio (1000 px)"
+
+msgid "plugins.generic.articleRankings.manage.previewPhone"
+msgstr "Teléfono (375 px)"
+
+msgid "plugins.generic.articleRankings.unavailable"
+msgstr "Las clasificaciones no están disponibles en este momento. Inténtelo de nuevo más tarde."
+
+msgid "plugins.generic.articleRankings.manage.running"
+msgstr "Se está actualizando la caché (inicio: {$started}). La página mostrará las nuevas cifras cuando termine."
+
+msgid "plugins.generic.articleRankings.manage.failed"
+msgstr "La última actualización no se completó ({$date}): {$reason} La página sigue mostrando las cifras anteriores, si las hay. Próximo intento automático: {$next}. \"Actualizar la caché ahora\" lo intenta de nuevo al momento."
+
+msgid "plugins.generic.articleRankings.manage.failed.unfinished"
+msgstr "se detuvo antes de terminar, normalmente por el límite de tiempo o de memoria de PHP del servidor."
+
+msgid "plugins.generic.articleRankings.manage.failed.timeLimit"
+msgstr "se detuvo poco antes del límite de tiempo de PHP ({$seconds} segundos). Pida a su proveedor que aumente max_execution_time o inténtelo cuando el servidor esté menos ocupado."
+
+msgid "plugins.generic.articleRankings.manage.statusUnknown"
+msgstr "No se pudo leer aquí el estado de la actualización. Vuelva a cargar esta página para verlo."
+
+msgid "plugins.generic.articleRankings.manage.previewError"
+msgstr "No se pudo cargar la vista previa. Es posible que su sesión haya terminado: vuelva a cargar esta página."

@@ -1,0 +1,1015 @@
+/**
+ * Article Rankings — page, preview and block styles.
+ *
+ * Copyright (c) 2026 OJS Services (ojs-services.com)
+ * Distributed under the GNU GPL v3. For full terms see the file LICENSE.
+ *
+ * Everything is scoped under .arnk. Text, fonts and link colours come from
+ * the theme; the accent defaults to the theme's link colour (set by
+ * js/articleRankings.js) and can be fixed in the settings.
+ *
+ * Looks:   .arnk-look-colorful (default)  ·  .arnk-look-plain (transparent,
+ *          thin currentColor frames, theme text colour; light and dark themes)
+ * Views:   .arnk-view-table | podium | cards | bars | editorial
+ * Layout follows the width of the content column (container queries), so
+ * the same page works beside a sidebar and on a 375 px phone.
+ */
+
+.arnk {
+	--arnk-line: rgba(128, 128, 128, 0.35);
+	--arnk-line: color-mix(in srgb, currentColor 22%, transparent);
+	--arnk-soft: rgba(128, 128, 128, 0.08);
+	--arnk-soft: color-mix(in srgb, currentColor 6%, transparent);
+	--arnk-light: rgba(128, 128, 128, 0.45);
+	--arnk-light: color-mix(in srgb, var(--arnk-accent, LinkText) 42%, transparent);
+	--arnk-up: #14532d;
+	--arnk-up-bg: #e3f3e8;
+	--arnk-down: #8a2c0e;
+	--arnk-down-bg: #fbe9e2;
+	container-type: inline-size;
+	container-name: arnk;
+	margin: 1rem 0 1.5rem;
+	line-height: 1.45;
+}
+
+.arnk *,
+.arnk *::before,
+.arnk *::after {
+	box-sizing: border-box;
+}
+
+.arnk-sr {
+	position: absolute !important;
+	width: 1px !important;
+	height: 1px !important;
+	padding: 0 !important;
+	margin: -1px !important;
+	overflow: hidden !important;
+	clip: rect(0, 0, 0, 0) !important;
+	white-space: nowrap !important;
+	border: 0 !important;
+}
+
+.arnk a:focus-visible,
+.arnk button:focus-visible,
+.arnk select:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------- tabs */
+
+.arnk-tabs ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.25rem 1.25rem;
+	margin: 0 0 1rem;
+	padding: 0;
+	list-style: none;
+	border-bottom: 2px solid var(--arnk-line);
+}
+
+.arnk-tabs li {
+	margin: 0;
+	padding: 0;
+}
+
+.arnk-tab {
+	display: inline-block;
+	padding: 0.55rem 0.1rem;
+	margin-bottom: -2px;
+	border-bottom: 3px solid transparent;
+	color: inherit;
+	text-decoration: none;
+}
+
+.arnk a.arnk-tab:hover {
+	border-bottom-color: var(--arnk-line);
+	text-decoration: none;
+}
+
+.arnk-tab.is-current {
+	font-weight: 700;
+	border-bottom-color: var(--arnk-accent, LinkText);
+}
+
+.arnk-look-plain .arnk-tab.is-current {
+	border-bottom-color: currentColor;
+}
+
+/* ------------------------------------------------------------- filters */
+
+.arnk-filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 0.75rem 1rem;
+	margin: 0 0 1rem;
+}
+
+.arnk-field {
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	min-width: 0;
+	max-width: 100%;
+	margin: 0;
+	font-size: 0.875em;
+	font-weight: 600;
+}
+
+.arnk-field select {
+	min-width: 10rem;
+	max-width: 100%;
+	padding: 0.45rem 0.6rem;
+	border: 1px solid var(--arnk-line);
+	border-radius: 6px;
+	background: transparent;
+	color: inherit;
+	font: inherit;
+	font-weight: 400;
+}
+
+.arnk-field select option {
+	color: #1d232b;
+	background: #fff;
+}
+
+.arnk-actions {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+}
+
+/* With the page script a choice applies at once: no "Apply" button. */
+.arnk.arnk-js .arnk-filters .arnk-button {
+	display: none;
+}
+
+.arnk[aria-busy="true"] .arnk-filters ~ * {
+	opacity: 0.6;
+	transition: opacity 0.15s;
+}
+
+.arnk .arnk-button {
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--arnk-accent, LinkText);
+	border-radius: 6px;
+	background: var(--arnk-accent, LinkText);
+	color: var(--arnk-on-accent, #fff);
+	font: inherit;
+	font-size: 0.875em;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.arnk.arnk-look-plain .arnk-button {
+	border-color: currentColor;
+	background: transparent;
+	color: inherit;
+}
+
+.arnk-reset {
+	font-size: 0.875em;
+}
+
+.arnk-context {
+	margin: 0 0 0.75rem;
+	font-size: 0.9375em;
+}
+
+.arnk-status {
+	padding: 1rem;
+	border: 1px dashed var(--arnk-line);
+	border-radius: 8px;
+}
+
+.arnk-note {
+	margin: 1rem 0 0;
+	font-size: 0.8125em;
+}
+
+.arnk-meta {
+	font-size: 0.8125em;
+}
+
+.arnk-title {
+	font-weight: 600;
+}
+
+.arnk-value,
+.arnk-number,
+.arnk-big,
+.arnk-rank,
+.arnk-badge {
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.arnk-spark polyline {
+	fill: none;
+	stroke: var(--arnk-accent, LinkText);
+	stroke-width: 2;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+}
+
+.arnk-look-plain .arnk-spark polyline {
+	stroke: currentColor;
+}
+
+.arnk ol,
+.arnk ul {
+	margin-left: 0;
+}
+
+/* --------------------------------------------------------- 1. table */
+
+.arnk-table-wrap {
+	border: 1px solid var(--arnk-line);
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.arnk-look-plain .arnk-table-wrap {
+	border-radius: 0;
+	border-color: currentColor;
+}
+
+.arnk-table {
+	width: 100%;
+	margin: 0;
+	border-collapse: collapse;
+	border: 0;
+	background: transparent;
+}
+
+.arnk-table th,
+.arnk-table td {
+	padding: 0.85rem 0.75rem;
+	border: 0;
+	background: transparent;
+	text-align: left;
+	vertical-align: middle;
+}
+
+.arnk-table thead th {
+	font-size: 0.75em;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	border-bottom: 1px solid var(--arnk-line);
+}
+
+.arnk-table tbody tr + tr td {
+	border-top: 1px solid var(--arnk-line);
+}
+
+.arnk-table .arnk-col-rank {
+	width: 4rem;
+}
+
+.arnk-table .arnk-col-issue {
+	width: 9rem;
+}
+
+.arnk-table .arnk-col-trend {
+	width: 7.5rem;
+}
+
+.arnk-table .arnk-col-value,
+.arnk-table .arnk-value {
+	width: 7rem;
+	text-align: right;
+}
+
+.arnk-table .arnk-rank {
+	font-size: 1.5em;
+	font-weight: 800;
+	line-height: 1;
+}
+
+.arnk-table tr.is-top .arnk-rank {
+	color: var(--arnk-accent, LinkText);
+}
+
+.arnk-look-plain .arnk-table tr.is-top .arnk-rank {
+	color: inherit;
+}
+
+.arnk-table .arnk-issue {
+	font-size: 0.8125em;
+}
+
+.arnk-table .arnk-meta {
+	margin-top: 0.2rem;
+}
+
+.arnk-table .arnk-number {
+	display: block;
+	font-size: 1.0625em;
+	font-weight: 700;
+}
+
+.arnk-increase {
+	display: block;
+	font-size: 0.75em;
+	font-weight: 600;
+	color: var(--arnk-up);
+}
+
+.arnk-look-plain .arnk-increase {
+	color: inherit;
+}
+
+
+@container arnk (max-width: 640px) {
+	.arnk-table,
+	.arnk-table tbody,
+	.arnk-table tr,
+	.arnk-table td {
+		display: block;
+	}
+	.arnk-table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0, 0, 0, 0);
+	}
+	.arnk-table tr {
+		display: grid;
+		grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+		grid-template-areas: "rank article value" "rank issue value";
+		column-gap: 0.75rem;
+		padding: 0.85rem 0.75rem;
+	}
+	.arnk-table tbody tr + tr {
+		border-top: 1px solid var(--arnk-line);
+	}
+	.arnk-table tbody tr + tr td {
+		border-top: 0;
+	}
+	.arnk-table td {
+		padding: 0;
+	}
+	.arnk-table .arnk-rank {
+		grid-area: rank;
+		align-self: start;
+	}
+	.arnk-table .arnk-article {
+		grid-area: article;
+	}
+	.arnk-table .arnk-issue {
+		grid-area: issue;
+		margin-top: 0.15rem;
+	}
+	.arnk-table .arnk-trend {
+		display: none;
+	}
+	.arnk-table .arnk-value {
+		grid-area: value;
+		width: auto;
+		align-self: start;
+	}
+}
+
+/* -------------------------------------------------------- 2. podium */
+
+.arnk-podium {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	align-items: end;
+	gap: 1rem;
+	margin: 0 0 1.25rem;
+	padding: 0;
+	list-style: none;
+}
+
+.arnk-podium-item {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+	min-height: 14rem;
+	margin: 0;
+	padding: 1.25rem;
+	border: 1px solid var(--arnk-line);
+	border-radius: 14px;
+	background: transparent;
+}
+
+/* No fills behind text: the theme's link colour keeps its own contrast. */
+.arnk-place-1 {
+	order: 2;
+	min-height: 17rem;
+	border: 2px solid var(--arnk-accent, LinkText);
+}
+
+.arnk-place-2 {
+	order: 1;
+}
+
+.arnk-place-3 {
+	order: 3;
+}
+
+.arnk-podium-item .arnk-title {
+	font-size: 1.0625em;
+	line-height: 1.3;
+}
+
+.arnk-place-1 .arnk-title {
+	font-size: 1.25em;
+}
+
+.arnk-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 2.5rem;
+	height: 2.5rem;
+	padding: 0 0.4rem;
+	border-radius: 999px;
+	background: currentColor;
+	font-weight: 800;
+	font-size: 1.125em;
+	align-self: flex-start;
+}
+
+.arnk-podium-item .arnk-badge {
+	color: inherit;
+	background: transparent;
+	border: 2px solid currentColor;
+}
+
+.arnk-look-colorful .arnk-place-1 .arnk-badge {
+	border-color: var(--arnk-accent, LinkText);
+	background: var(--arnk-accent, LinkText);
+	color: var(--arnk-on-accent, #fff);
+}
+
+.arnk-figure {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.4rem;
+	margin-top: auto;
+}
+
+.arnk-big {
+	font-size: 1.75em;
+	font-weight: 800;
+	line-height: 1.1;
+}
+
+.arnk-unit,
+.arnk-split {
+	font-size: 0.8125em;
+}
+
+.arnk-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid var(--arnk-line);
+}
+
+.arnk-list-item {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 1rem;
+	margin: 0;
+	padding: 0.85rem 0.25rem;
+	border-bottom: 1px solid var(--arnk-line);
+}
+
+.arnk-list-item .arnk-rank {
+	width: 2.25rem;
+	font-size: 1.125em;
+	font-weight: 800;
+}
+
+.arnk-list-item .arnk-article {
+	flex: 999 1 18rem;
+	min-width: 0;
+}
+
+.arnk-meter {
+	flex: 1 1 8rem;
+	height: 0.5rem;
+	border-radius: 999px;
+	background: var(--arnk-soft);
+	overflow: hidden;
+}
+
+.arnk-meter span {
+	display: block;
+	height: 100%;
+	border-radius: 999px;
+	background: var(--arnk-accent, LinkText);
+}
+
+.arnk-look-plain .arnk-meter {
+	border: 1px solid currentColor;
+	border-radius: 0;
+	background: transparent;
+}
+
+.arnk-look-plain .arnk-meter span {
+	border-radius: 0;
+	background: currentColor;
+}
+
+.arnk-list-item .arnk-value {
+	min-width: 4.5rem;
+	text-align: right;
+	font-weight: 700;
+}
+
+.arnk-look-plain .arnk-podium-item {
+	border-radius: 0;
+	border-color: currentColor;
+	background: transparent;
+}
+
+.arnk-look-plain .arnk-place-1 {
+	border-width: 2px;
+}
+
+@container arnk (max-width: 640px) {
+	.arnk-podium {
+		grid-template-columns: minmax(0, 1fr);
+	}
+	.arnk-podium-item,
+	.arnk-place-1 {
+		order: 0;
+		min-height: 0;
+	}
+	.arnk-place-1 .arnk-title {
+		font-size: 1.125em;
+	}
+	.arnk-meter {
+		display: none;
+	}
+}
+
+/* --------------------------------------------------------- 3. cards */
+
+.arnk-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+	gap: 1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.arnk-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.55rem;
+	margin: 0;
+	padding: 1.1rem 1.1rem 1rem;
+	border: 1px solid var(--arnk-line);
+	border-top: 4px solid var(--arnk-accent, LinkText);
+	border-radius: 12px;
+	background: transparent;
+}
+
+.arnk-card-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+
+.arnk-card .arnk-badge {
+	min-width: 0;
+	height: auto;
+	padding: 0;
+	background: transparent;
+	color: var(--arnk-accent, LinkText);
+	font-size: 0.9375em;
+}
+
+.arnk-card .arnk-title {
+	font-size: 1.0625em;
+	line-height: 1.32;
+}
+
+.arnk-growth {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.25rem;
+	padding: 0.2rem 0.55rem;
+	border-radius: 999px;
+	font-size: 0.75em;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.arnk-growth-up {
+	color: #14532d; /* on its own light background, never adjusted */
+	background: var(--arnk-up-bg);
+}
+
+.arnk-growth-down {
+	color: #8a2c0e;
+	background: var(--arnk-down-bg);
+}
+
+.arnk-growth-new,
+.arnk-growth-same {
+	color: #1d232b;
+	background: #edf0f3;
+}
+
+.arnk-card-foot {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: 0.75rem;
+	margin-top: auto;
+	padding-top: 0.6rem;
+	border-top: 1px solid var(--arnk-line);
+}
+
+.arnk-pair {
+	display: flex;
+	gap: 1rem;
+	margin: 0;
+}
+
+.arnk-pair dt {
+	order: 2;
+	margin: 0;
+	font-size: 0.75em;
+	font-weight: 400;
+}
+
+.arnk-pair dd {
+	margin: 0;
+	font-size: 1.125em;
+	font-weight: 800;
+	font-variant-numeric: tabular-nums;
+}
+
+.arnk-pair div {
+	display: flex;
+	flex-direction: column;
+}
+
+.arnk-look-plain .arnk-card {
+	border: 1px solid currentColor;
+	border-radius: 0;
+	background: transparent;
+}
+
+.arnk-look-plain .arnk-card .arnk-badge {
+	color: inherit;
+}
+
+.arnk-look-plain .arnk-growth {
+	border: 1px solid currentColor;
+	border-radius: 0;
+	background: transparent;
+	color: inherit;
+}
+
+/* ---------------------------------------------------------- 4. bars */
+
+.arnk-legend {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.25rem;
+	margin: 0 0 1rem;
+	padding: 0;
+	list-style: none;
+	font-size: 0.8125em;
+}
+
+.arnk-legend li {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4rem;
+	margin: 0;
+}
+
+.arnk-swatch {
+	display: inline-block;
+	width: 0.85rem;
+	height: 0.85rem;
+	border-radius: 3px;
+}
+
+.arnk-swatch-views,
+.arnk-bar-views {
+	background: var(--arnk-accent, LinkText);
+}
+
+.arnk-swatch-downloads,
+.arnk-bar-downloads {
+	background: var(--arnk-light);
+}
+
+.arnk-bars {
+	display: flex;
+	flex-direction: column;
+	gap: 1.1rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.arnk-bar-item {
+	display: grid;
+	grid-template-columns: 2.25rem minmax(0, 1fr);
+	gap: 0.25rem 0.75rem;
+	margin: 0;
+}
+
+.arnk-bar-item .arnk-rank {
+	font-weight: 800;
+}
+
+.arnk-bar-body {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4rem;
+	min-width: 0;
+}
+
+.arnk-bar-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.15rem 0.75rem;
+}
+
+.arnk-bar-line {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+}
+
+.arnk-bar {
+	display: flex;
+	flex-grow: 1;
+	gap: 2px;
+	height: 0.875rem;
+}
+
+.arnk-bar span {
+	display: block;
+	height: 100%;
+	min-width: 2px;
+}
+
+.arnk-bar-views {
+	border-radius: 4px 0 0 4px;
+}
+
+.arnk-bar-downloads {
+	border-radius: 0 4px 4px 0;
+}
+
+.arnk-bar-line .arnk-value {
+	min-width: 4.5rem;
+	text-align: right;
+	font-weight: 700;
+}
+
+.arnk-look-plain .arnk-swatch-views,
+.arnk-look-plain .arnk-bar-views {
+	background: currentColor;
+}
+
+.arnk-look-plain .arnk-swatch-downloads,
+.arnk-look-plain .arnk-bar-downloads {
+	background: rgba(128, 128, 128, 0.5);
+	background: color-mix(in srgb, currentColor 35%, transparent);
+}
+
+.arnk-look-plain .arnk-bar span,
+.arnk-look-plain .arnk-swatch {
+	border-radius: 0;
+}
+
+/* ----------------------------------------------------- 5. editorial */
+
+.arnk-editorial {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+	column-gap: 3rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 3px double currentColor;
+}
+
+.arnk-ed-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 1rem;
+	margin: 0;
+	padding: 1.25rem 0;
+	border-bottom: 1px solid var(--arnk-line);
+}
+
+.arnk-ed-rank {
+	/* Sized by its own font: two digits ("10" … "50") stay on one line. */
+	flex: 0 0 auto;
+	min-width: 1.35em;
+	white-space: nowrap;
+	font-family: Georgia, "Times New Roman", "Source Serif 4", serif;
+	font-size: 2.75em;
+	font-weight: 700;
+	line-height: 0.9;
+}
+
+.arnk-ed-item.is-top .arnk-ed-rank {
+	color: var(--arnk-accent, LinkText);
+}
+
+.arnk-look-plain .arnk-ed-item.is-top .arnk-ed-rank {
+	color: inherit;
+}
+
+.arnk-ed-body {
+	display: flex;
+	flex-direction: column;
+	gap: 0.35rem;
+	min-width: 0;
+}
+
+.arnk-ed-body .arnk-title {
+	font-family: Georgia, "Times New Roman", "Source Serif 4", serif;
+	font-size: 1.125em;
+	line-height: 1.3;
+}
+
+.arnk-ed-figures {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.75rem;
+	font-size: 0.8125em;
+}
+
+.arnk-ed-figures .arnk-value {
+	font-weight: 700;
+}
+
+.arnk-move {
+	font-weight: 700;
+	white-space: nowrap;
+}
+
+.arnk-move-up {
+	color: var(--arnk-up);
+}
+
+.arnk-move-down {
+	color: var(--arnk-down);
+}
+
+.arnk-move-new {
+	padding: 0 0.35rem;
+	border: 1px solid currentColor;
+	font-size: 0.875em;
+	letter-spacing: 0.04em;
+}
+
+.arnk-look-plain .arnk-move {
+	color: inherit;
+}
+
+@container arnk (max-width: 420px) {
+	.arnk-ed-rank {
+		font-size: 2.25em;
+	}
+}
+
+/* -------------------------------------------------------------- block */
+
+.arnk-block {
+	margin: 0;
+	container-type: normal;
+}
+
+.arnk-block-period {
+	margin: 0 0 0.5rem;
+	font-size: 0.8125em;
+}
+
+.arnk-block-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.arnk-block-list li {
+	display: flex;
+	gap: 0.6rem;
+	margin: 0;
+	padding: 0.45rem 0;
+	border-top: 1px solid var(--arnk-line);
+}
+
+.arnk-block-list .arnk-rank {
+	min-width: 1.5rem;
+	font-weight: 800;
+	color: var(--arnk-accent, LinkText);
+}
+
+.arnk-look-plain .arnk-block-list .arnk-rank {
+	color: inherit;
+}
+
+.arnk-block-body {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.arnk-block .arnk-title {
+	font-weight: 400;
+	line-height: 1.3;
+}
+
+.arnk-block-more {
+	margin: 0.5rem 0 0;
+	font-size: 0.875em;
+	font-weight: 600;
+}
+
+/* ----------------------------------------------------- page extras */
+
+.arnk-manage-link {
+	margin-top: 1rem;
+	font-size: 0.875em;
+}
+
+/* The page title as h2, on themes whose header carries its own h1 (a site
+   logo): sized like a page title, not like a section heading. */
+.page_article_rankings > .arnk-page-title {
+	margin: 0.5em 0;
+	font-size: 1.5rem;
+	font-weight: 700;
+	line-height: 1.25;
+}
+
+/* Set by js/articleRankings.js only when the theme gives plugin pages no
+   container (the page touches both window edges). */
+.page_article_rankings.arnk-page-edge {
+	box-sizing: border-box;
+	max-width: 1140px;
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: 1rem;
+	padding-right: 1rem;
+}
+
+/* --------------------------------------------- accessibility & print */
+
+@media (forced-colors: active) {
+	.arnk-tab.is-current {
+		border-bottom-color: Highlight;
+	}
+	.arnk-table-wrap,
+	.arnk-podium-item,
+	.arnk-card,
+	.arnk-growth,
+	.arnk-meter {
+		border-color: CanvasText;
+	}
+	.arnk-bar span,
+	.arnk-meter span,
+	.arnk-swatch {
+		forced-color-adjust: none;
+		background: Highlight;
+	}
+	.arnk-bar-downloads,
+	.arnk-swatch-downloads {
+		background: GrayText;
+	}
+	.arnk-spark polyline {
+		stroke: CanvasText;
+	}
+}
+
+@media print {
+	.arnk-tabs,
+	.arnk-filters,
+	.arnk-spark,
+	.arnk-meter {
+		display: none;
+	}
+	.arnk-podium-item,
+	.arnk-card {
+		break-inside: avoid;
+	}
+}
