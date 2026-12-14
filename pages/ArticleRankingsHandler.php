@@ -262,7 +262,7 @@ class ArticleRankingsHandler extends Handler {
 		header('Content-Type: text/html; charset=utf-8');
 		header('Cache-Control: no-store');
 		if (!$snapshot) {
-			return '<p class="arnk-manage-empty">' . htmlspecialchars(__('plugins.generic.articleRankings.building')) . '</p>';
+			return '<p class="arnk-manage-empty">' . htmlspecialchars(__('plugins.generic.articleRankings.manage.building')) . '</p>';
 		}
 		$settings = $this->_draftSettings($request->getUserVar('s'), $plugin->getAllSettings($context->getId()));
 		$this->setupTemplate($request);
@@ -356,6 +356,8 @@ class ArticleRankingsHandler extends Handler {
 		$since = $request->getUserVar('since');
 		$since = is_scalar($since) ? (int) $since : 0;
 
+		// A server that answers one request at a time builds here (see runDeferredBuild()).
+		$service->runDeferredBuild(true);
 		$out = array('running' => $service->isRefreshing(), 'error' => false, 'message' => '', 'status' => '');
 		if ($out['running']) {
 			$notice = $this->_buildNotice($service);
@@ -365,7 +367,7 @@ class ArticleRankingsHandler extends Handler {
 		$meta = $service->getCache()->getMeta();
 		$status = $service->getBuildStatus();
 		if ($meta && (int) $meta['builtAt'] >= $since) {
-			$out['message'] = __('plugins.generic.articleRankings.manage.rebuilt', array(
+			$out['message'] = ArticleRankingsPresenter::countText('plugins.generic.articleRankings.manage.rebuilt', (int) $meta['count'], array(
 				'articles' => ArticleRankingsPresenter::formatNumber((int) $meta['count']),
 				'ms'       => ArticleRankingsPresenter::formatNumber(isset($meta['buildMs']) ? (int) $meta['buildMs'] : 0),
 			));
@@ -430,8 +432,8 @@ class ArticleRankingsHandler extends Handler {
 	 * @return string plain text
 	 */
 	private function _statusLine($snapshot, $settings) {
-		if (!$snapshot) return __('plugins.generic.articleRankings.building');
-		return __('plugins.generic.articleRankings.manage.status', array(
+		if (!$snapshot) return __('plugins.generic.articleRankings.manage.building');
+		return ArticleRankingsPresenter::countText('plugins.generic.articleRankings.manage.status', (int) $snapshot['count'], array(
 			'updated'  => ArticleRankingsPresenter::formatDateTime((int) $snapshot['builtAt']),
 			'articles' => ArticleRankingsPresenter::formatNumber((int) $snapshot['count']),
 			'ms'       => ArticleRankingsPresenter::formatNumber(isset($snapshot['buildMs']) ? (int) $snapshot['buildMs'] : 0),

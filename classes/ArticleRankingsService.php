@@ -121,6 +121,7 @@ class ArticleRankingsService {
 	 *  scheduled after this response)
 	 */
 	public function getSnapshot($allowSyncBuild = false) {
+		$this->runDeferredBuild();
 		$snapshot = $this->_cache->getSnapshot();
 		if ($snapshot) {
 			if ($this->isExpired($snapshot)) $this->scheduleRebuild();
@@ -150,6 +151,7 @@ class ArticleRankingsService {
 	 * @return array|null ['builtAt', 'today', ...]
 	 */
 	public function getSnapshotMeta() {
+		$this->runDeferredBuild();
 		$meta = $this->_cache->getMeta();
 		if (!$meta) return $this->getSnapshot(false);
 		if ($this->isExpired($meta)) $this->scheduleRebuild();
@@ -253,16 +255,55 @@ class ArticleRankingsService {
 
 	/**
 	 * Rebuild without keeping a visitor waiting, at most once at a time.
+	 * On a server that answers one request at a time the build is left to
+	 * the next request instead (runDeferredBuild()).
 	 *
 	 * @param bool $forced an editor asked (requestRebuild()): no back-off
 	 */
 	public function scheduleRebuild($forced = false) {
 		if ($this->_scheduled || (!$forced && !$this->mayStartBuild())) return;
 		$this->_scheduled = true;
+		if (self::isSingleWorker()) {
+			$this->_cache->setDeferredTime(time());
+			return;
+		}
 		$service = $this;
 		register_shutdown_function(function () use ($service, $forced) {
 			$service->runScheduledRebuild($forced);
 		});
+	}
+
+	/**
+	 * Does this server answer one request at a time? PHP's built-in web
+	 * server does (local tests and demos), unless PHP_CLI_SERVER_WORKERS
+	 * starts more workers, which Windows does not support. There a build
+	 * after the response would hold back the page's own stylesheets and
+	 * images until it ends: the visitor would see an empty page instead of
+	 * the "being prepared" message. A request to the site itself would only
+	 * wait in the same queue.
+	 *
+	 * @return bool
+	 */
+	public static function isSingleWorker() {
+		if (PHP_SAPI !== 'cli-server') return false;
+		return DIRECTORY_SEPARATOR === '\\' || (int) getenv('PHP_CLI_SERVER_WORKERS') < 2;
+	}
+
+	/**
+	 * A build an earlier request left to this one (isSingleWorker()) runs
+	 * here, before this request's page is made. The browser keeps the
+	 * earlier page with its "being prepared" message on screen meanwhile.
+	 * A build this request left itself waits for the next one. An
+	 * editor's "Refresh the cache now" is built by the status request of
+	 * the management page, which follows it as on other servers.
+	 *
+	 * @param bool $status called by the management page's status request
+	 */
+	public function runDeferredBuild($status = false) {
+		if ($this->_scheduled || !self::isSingleWorker() || !$this->_cache->getDeferredTime()) return;
+		if (!$status && $this->isRefreshing()) return;
+		$this->_cache->setDeferredTime(0);
+		$this->rebuildIfNeeded();
 	}
 
 	/**
@@ -283,7 +324,7 @@ class ArticleRankingsService {
 	 */
 	public function holdResponseIfDue() {
 		static $holding = false;
-		if ($holding || self::canFinishRequest() || headers_sent()) return;
+		if ($holding || self::canFinishRequest() || self::isSingleWorker() || headers_sent()) return;
 		$meta = $this->_cache->getMeta();
 		if ($meta && !$this->isExpired($meta)) return;
 		if (!$this->mayStartBuild()) return;

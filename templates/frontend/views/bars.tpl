@@ -29,7 +29,7 @@
 					</div>
 					<span class="arnk-value">{$row.value|escape}</span>
 				</div>
-				<span class="arnk-sr">{translate key="plugins.generic.articleRankings.split" views=$row.views|escape downloads=$row.downloads|escape}</span>
+				<span class="arnk-sr">{$row.split|escape}</span>
 			</div>
 		</li>
 	{/foreach}

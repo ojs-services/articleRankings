@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.0.5
+
+For OJS 3.4 and 3.5.
+
+- A count of one takes the singular in English and Spanish: "1 view", "1 download", "Up 1 place", "1 article with usage".
+- PHP's built-in web server (local tests and demos) answers one request at a time. There the ranking page no longer stays empty while the first rankings are built: it shows the "being prepared" message, and the rankings follow when it reloads. Other web servers work as before.
+- Turkish texts use the menu names of the OJS interface ("Yönlendirme Menüleri").
+- While the first rankings are prepared, the ranking page says that it reloads itself; the management page asks for a reload.
+- README: the menu path as OJS shows it, and when the Apply and Clear filters controls appear.
+
 ## 2.0.0.4 — First public release
 
 For OJS 3.4 and 3.5.

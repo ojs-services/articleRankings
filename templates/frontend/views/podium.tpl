@@ -19,11 +19,11 @@
 				</div>
 				<div class="arnk-figure">
 					<span class="arnk-big">{$row.value|escape}</span>
-					<span class="arnk-unit">{$arnk.unit|escape}</span>
+					<span class="arnk-unit">{$row.unit|escape}</span>
 				</div>
 				{if $arnk.tab == 'total' || $arnk.tab == 'rising'}
 					<div class="arnk-split">
-						{translate key="plugins.generic.articleRankings.split" views=$row.views|escape downloads=$row.downloads|escape}
+						{$row.split|escape}
 					</div>
 				{/if}
 			</li>

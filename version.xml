@@ -11,8 +11,8 @@
 <version>
 	<application>articleRankings</application>
 	<type>plugins.generic</type>
-	<release>2.0.0.4</release>
-	<date>2026-12-14</date>
+	<release>2.0.0.5</release>
+	<date>2026-12-15</date>
 	<lazy-load>1</lazy-load>
 	<class>ArticleRankingsPlugin</class>
 	<compatibility application="ojs2">
