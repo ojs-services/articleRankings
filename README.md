@@ -25,11 +25,11 @@ The other four layouts of the same page, chosen on the management page:
 - **Ranking page** at `/index.php/<journal>/rankings`, drawn inside your theme's header and footer.
 - **Four rankings:** most read (abstract page views), most downloaded (galley file downloads), total (both), and rising (last 30 days compared with the 30 days before).
 - **Periods:** this month, last 30 days, this year, last year, all time, and any earlier year with usage.
-- **Filters:** section, publication year or issue, and article language. Filters with a single choice are hidden. The period and the year / issue lists offer only choices with usage in each other, and a choice applies at once.
+- **Filters:** section, publication year or issue, and article language. Filters with a single choice are hidden. The period and the year / issue lists offer only choices with usage in each other, and a choice applies at once. Without JavaScript the same form has an **Apply** button. While a section, year / issue or language is chosen, **Clear filters** returns to the full list.
 - **Five layouts** you choose in the settings: ranking table (default), podium and list, card grid, bar chart, and editorial top list (with rank changes ▲ ▼ NEW).
 - **Two colour modes:** colourful (default), and theme-matched (plain: transparent background, thin frames, the theme's own text colour; suits light and dark themes).
 - **Accent colour** taken from your theme's link colour, or a colour you choose.
-- **Navigation menu item type "Article Rankings"**, ready in *Settings › Website › Navigation Menus*. Optionally, the plugin adds a link to the end of the primary menu once.
+- **Navigation Menu Type "Article Rankings"**, ready in *Settings › Website › Setup › Navigation*. Optionally, the plugin adds a link to the end of the primary menu once.
 - **Management page** in the left menu of the editorial interface, with a live preview that updates as you change a setting.
 - **Optional sidebar block** with the first articles of one ranking and a "See all" link. It does not replace any other block.
 - **English, Turkish and Spanish** interface. In any other interface language the plugin's texts appear in English, never as raw keys; OJS's own texts stay in that language.
@@ -61,7 +61,7 @@ Articles are listed only while they are published. Trend lines show the last 12 
 1. *Settings › Website › Plugins › Upload a New Plugin*, choose `articleRankings-ojs3.3-<version>.tar.gz`. (For OJS 3.4 and 3.5 use `articleRankings-ojs3.4-3.5-<version>.tar.gz`. A package for the other OJS line shows as "Article Rankings: wrong package" in the plugin list; delete it there and upload the right one. Do the same after upgrading OJS from 3.3.)
 2. Enable **Article Rankings** in the list of generic plugins.
 3. Open **Article Rankings** in the left menu (or *Settings* next to the plugin) to choose the layout, colours and options.
-4. Add the page to your menu: *Settings › Website › Navigation Menus*, item type **Article Rankings** (or switch on "Add a link to the primary menu" on the management page).
+4. Add the page to your menu: in *Settings › Website › Setup › Navigation*, add a menu item with the Navigation Menu Type **Article Rankings** (or switch on "Add a link to the primary menu" on the management page).
 
 ## Settings
 
@@ -85,11 +85,11 @@ The block is placed like any other block: *Settings › Website › Appearance �
 
 ## Disabling and removal
 
-Disabling the plugin removes the menu link it added itself and the journal's cached files. If you added an "Article Rankings" item to a menu by hand, remove it in *Navigation Menus* too: OJS keeps showing items of a disabled plugin's type.
+Disabling the plugin removes the menu link it added itself and the journal's cached files. If you added an "Article Rankings" item to a menu by hand, remove it under *Navigation* too: OJS keeps showing items of a disabled plugin's type.
 
 The settings stay in the database (table `plugin_settings`, plugin name `articlerankingsplugin`), so enabling the plugin again restores them. After deleting the plugin you may also delete the folder `cache/articleRankings/` and, for no trace at all, those settings rows. When a journal is deleted, its folder `cache/articleRankings/<journal id>/` can go too.
 
-The menu link the plugin added follows changes of the page title, in each language where it was not renamed in *Navigation Menus*.
+The menu link the plugin added follows changes of the page title, in each language where it was not renamed under *Navigation*.
 
 ## Privacy
 

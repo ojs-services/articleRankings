@@ -27,7 +27,10 @@ msgid "plugins.generic.articleRankings.navMenuItem.description"
 msgstr "Enlace a la página de artículos más leídos, más descargados y en ascenso."
 
 msgid "plugins.generic.articleRankings.building"
-msgstr "Se están preparando las clasificaciones. Vuelva a cargar la página en unos segundos."
+msgstr "Se están preparando las clasificaciones. La página se volverá a cargar sola en breve."
+
+msgid "plugins.generic.articleRankings.manage.building"
+msgstr "Se están preparando las clasificaciones. Vuelva a cargar esta página en unos segundos para verlas."
 
 msgid "plugins.generic.articleRankings.empty"
 msgstr "Todavía no hay uso registrado para esta selección."
@@ -63,6 +66,18 @@ msgid "plugins.generic.articleRankings.unit.total"
 msgstr "lecturas y descargas"
 
 msgid "plugins.generic.articleRankings.unit.rising"
+msgstr "en los últimos 30 días"
+
+msgid "plugins.generic.articleRankings.unit.read.one"
+msgstr "lectura"
+
+msgid "plugins.generic.articleRankings.unit.download.one"
+msgstr "descarga"
+
+msgid "plugins.generic.articleRankings.unit.total.one"
+msgstr "lectura o descarga"
+
+msgid "plugins.generic.articleRankings.unit.rising.one"
 msgstr "en los últimos 30 días"
 
 msgid "plugins.generic.articleRankings.col.rank"
@@ -147,7 +162,19 @@ msgid "plugins.generic.articleRankings.note.movement"
 msgstr "Las flechas indican el cambio de puesto respecto al periodo anterior."
 
 msgid "plugins.generic.articleRankings.split"
-msgstr "{$views} lecturas · {$downloads} descargas"
+msgstr "{$views} · {$downloads}"
+
+msgid "plugins.generic.articleRankings.count.views"
+msgstr "{$count} lecturas"
+
+msgid "plugins.generic.articleRankings.count.views.one"
+msgstr "{$count} lectura"
+
+msgid "plugins.generic.articleRankings.count.downloads"
+msgstr "{$count} descargas"
+
+msgid "plugins.generic.articleRankings.count.downloads.one"
+msgstr "{$count} descarga"
 
 msgid "plugins.generic.articleRankings.legend.views"
 msgstr "Lecturas"
@@ -181,6 +208,12 @@ msgstr "Sube {$places} puestos"
 
 msgid "plugins.generic.articleRankings.move.downLabel"
 msgstr "Baja {$places} puestos"
+
+msgid "plugins.generic.articleRankings.move.upLabel.one"
+msgstr "Sube {$places} puesto"
+
+msgid "plugins.generic.articleRankings.move.downLabel.one"
+msgstr "Baja {$places} puesto"
 
 msgid "plugins.generic.articleRankings.move.sameLabel"
 msgstr "Mismo puesto"
@@ -239,6 +272,9 @@ msgstr "Actualizar la caché ahora"
 msgid "plugins.generic.articleRankings.manage.status"
 msgstr "Última actualización: {$updated} · {$articles} artículos con uso · preparada en {$ms} ms · próxima actualización después de {$next}."
 
+msgid "plugins.generic.articleRankings.manage.status.one"
+msgstr "Última actualización: {$updated} · {$articles} artículo con uso · preparada en {$ms} ms · próxima actualización después de {$next}."
+
 msgid "plugins.generic.articleRankings.manage.view"
 msgstr "Diseño"
 
@@ -276,7 +312,7 @@ msgid "plugins.generic.articleRankings.manage.autoMenu"
 msgstr "Añadir un enlace al menú principal"
 
 msgid "plugins.generic.articleRankings.manage.autoMenu.help"
-msgstr "Si lo activa, el enlace se añade una sola vez al final del menú principal. El tipo de elemento \"Clasificación de artículos\" está siempre disponible en Menús de navegación."
+msgstr "Si lo activa, el enlace se añade una sola vez al final del menú principal. El tipo de menú de navegación \"Clasificación de artículos\" está siempre disponible en Menús de navegación."
 
 msgid "plugins.generic.articleRankings.manage.menuPresent"
 msgstr "El menú principal tiene un enlace a esta página."
@@ -331,6 +367,9 @@ msgstr "Ajustes de Clasificación de artículos guardados."
 
 msgid "plugins.generic.articleRankings.manage.rebuilt"
 msgstr "Caché actualizada: {$articles} artículos con uso, {$ms} ms."
+
+msgid "plugins.generic.articleRankings.manage.rebuilt.one"
+msgstr "Caché actualizada: {$articles} artículo con uso, {$ms} ms."
 
 msgid "plugins.generic.articleRankings.manage.rebuildNotStarted"
 msgstr "La actualización no se inició. Vuelva a pulsar \"Actualizar la caché ahora\" en un momento."

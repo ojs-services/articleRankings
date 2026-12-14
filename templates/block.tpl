@@ -17,7 +17,7 @@
 					<span class="arnk-rank">{$row.rank|escape}</span>
 					<span class="arnk-block-body">
 						<a class="arnk-title" href="{$row.url|escape}">{$row.titleHtml|strip_unsafe_html}</a>
-						<span class="arnk-meta">{$row.value|escape} {$arnkBlock.unit|escape}</span>
+						<span class="arnk-meta">{$row.value|escape} {$row.unit|escape}</span>
 					</span>
 				</li>
 			{/foreach}

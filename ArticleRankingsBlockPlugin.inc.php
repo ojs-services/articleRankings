@@ -79,6 +79,7 @@ class ArticleRankingsBlockPlugin extends BlockPlugin {
 					'url'       => $row['url'],
 					'titleHtml' => $row['titleHtml'],
 					'value'     => ArticleRankingsPresenter::formatNumber($row['value']),
+					'unit'      => ArticleRankingsPresenter::countText('plugins.generic.articleRankings.unit.' . $query['tab'], $row['value']),
 				);
 			}
 			$params = array();
@@ -91,7 +92,6 @@ class ArticleRankingsBlockPlugin extends BlockPlugin {
 					'period' => $query['tab'] === 'rising'
 						? __('plugins.generic.articleRankings.period.d30')
 						: $presenter->periodLabel($query['period'], (int) substr($snapshot['today'], 0, 4)),
-					'unit'   => __('plugins.generic.articleRankings.unit.' . $query['tab']),
 					'look'   => $settings['look'],
 					'accent' => $settings['accentColor'],
 					'onAccent' => $settings['accentColor'] ? ArticleRankingsPresenter::textOn($settings['accentColor']) : '',

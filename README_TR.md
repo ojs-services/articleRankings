@@ -25,11 +25,11 @@ Aynı sayfanın öbür dört görünümü (yönetim sayfasından seçilir):
 - **Sıralama sayfası:** `/index.php/<dergi>/rankings`. Temanızın üst ve alt bölümleri içinde görünür.
 - **Dört sıralama:** en çok okunan (özet sayfası görüntüleme), en çok indirilen (galley dosyası indirme), toplam (ikisi birlikte) ve hızla yükselen (son 30 gün, önceki 30 güne göre).
 - **Dönemler:** bu ay, son 30 gün, bu yıl, geçen yıl, tüm zamanlar ve kullanım kaydı olan daha eski her yıl.
-- **Filtreler:** bölüm, yayın yılı ya da sayı, makale dili. Tek seçeneği olan filtre gösterilmez. Dönem ile yayın yılı / sayı listeleri birbirine bağlıdır: her biri yalnız ötekinde kullanımı olan seçenekleri gösterir; seçim hemen uygulanır.
+- **Filtreler:** bölüm, yayın yılı ya da sayı, makale dili. Tek seçeneği olan filtre gösterilmez. Dönem ile yayın yılı / sayı listeleri birbirine bağlıdır: her biri yalnız ötekinde kullanımı olan seçenekleri gösterir; seçim hemen uygulanır. JavaScript çalışmıyorsa aynı form **Uygula** düğmesiyle çalışır. Bölüm, yıl / sayı ya da dil seçiliyken **Filtreleri temizle** tam listeye döner.
 - **Beş görünüm**, ayarlardan seçilir: sıralama tablosu (varsayılan), podyum ve liste, kart ızgarası, çubuk grafik ve editoryal liste (sıra değişimiyle: ▲ ▼ YENİ).
 - **İki renk modu:** renkli (varsayılan) ve tema uyumlu (sade: saydam zemin, ince çerçeve, temanın kendi metin rengi; açık ve koyu temalara uyar).
 - **Vurgu rengi** temanın bağlantı renginden alınır ya da sizin seçtiğiniz renk olur.
-- **"Makale Sıralamaları" menü öğesi türü**, *Ayarlar › Web Sitesi › Gezinti Menüleri*'nde hazırdır. İsterseniz eklenti birincil menünün sonuna bir kez bağlantı ekler.
+- **"Makale Sıralamaları" yönlendirme menü türü**, *Ayarlar › Web Sitesi › Ayar › Yönlendirme Menüleri*'nde hazırdır. İsterseniz eklenti birincil menünün sonuna bir kez bağlantı ekler.
 - **Yönetim sayfası:** editör arayüzünün sol menüsünde. Ayar değiştikçe güncellenen canlı önizleme içerir.
 - **İsteğe bağlı kenar bloğu:** bir sıralamanın ilk makaleleri ve "Tümünü gör" bağlantısı. Başka bir bloğun yerine geçmez.
 - **Türkçe, İngilizce ve İspanyolca** arayüz. Başka bir arayüz dilinde eklentinin metinleri İngilizce görünür, ham anahtar görünmez; OJS'nin kendi metinleri o dilde kalır.
@@ -61,7 +61,7 @@ Yalnız yayında olan makaleler listelenir. Eğilim çizgileri tamamlanmış son
 1. *Ayarlar › Web Sitesi › Eklentiler › Yeni Eklenti Yükle*: `articleRankings-ojs3.3-<sürüm>.tar.gz` dosyasını seçin. (OJS 3.4 ve 3.5 için `articleRankings-ojs3.4-3.5-<sürüm>.tar.gz`. Öbür OJS hattının paketi eklenti listesinde "Article Rankings (Makale Sıralamaları): yanlış paket" diye görünür; orada silip doğru paketi yükleyin. OJS'yi 3.3'ten yükselttikten sonra da aynısını yapın.)
 2. Generic eklentiler listesinde **Article Rankings**'i etkinleştirin.
 3. Görünümü, renkleri ve seçenekleri belirlemek için sol menüden **Makale Sıralamaları**'nı açın (ya da eklentinin yanındaki *Ayarlar*'a tıklayın).
-4. Sayfayı menüye ekleyin: *Ayarlar › Web Sitesi › Gezinti Menüleri*, öğe türü **Makale Sıralamaları**. Ya da yönetim sayfasında "Birincil menüye bağlantı ekle"yi açın.
+4. Sayfayı menüye ekleyin: *Ayarlar › Web Sitesi › Ayar › Yönlendirme Menüleri*'nde bir menü öğesi ekleyin, Yönlendirme Menü Türü **Makale Sıralamaları**. Ya da yönetim sayfasında "Birincil menüye bağlantı ekle"yi açın.
 
 ## Ayarlar
 
@@ -85,11 +85,11 @@ Blok, öteki bloklar gibi *Ayarlar › Web Sitesi › Görünüm › Kenar Çubu
 
 ## Devre dışı bırakma ve kaldırma
 
-Eklentiyi devre dışı bırakmak, kendi eklediği menü bağlantısını ve derginin önbellek dosyalarını kaldırır. Menüye elle "Makale Sıralamaları" öğesi eklediyseniz onu da *Gezinti Menüleri*'nden kaldırın: OJS, kapalı bir eklentinin türündeki öğeleri göstermeye devam eder.
+Eklentiyi devre dışı bırakmak, kendi eklediği menü bağlantısını ve derginin önbellek dosyalarını kaldırır. Menüye elle "Makale Sıralamaları" öğesi eklediyseniz onu da *Yönlendirme Menüleri*'nden kaldırın: OJS, kapalı bir eklentinin türündeki öğeleri göstermeye devam eder.
 
 Ayarlar veritabanında kalır (`plugin_settings` tablosu, eklenti adı `articlerankingsplugin`); eklenti yeniden etkinleştirilince geri gelir. Eklentiyi sildikten sonra `cache/articleRankings/` klasörünü ve hiç iz kalmasın isterseniz bu ayar satırlarını da silebilirsiniz. Bir dergi silinince onun `cache/articleRankings/<dergi kimliği>/` klasörü de silinebilir.
 
-Eklentinin eklediği menü bağlantısı, *Gezinti Menüleri*'nde adı değiştirilmemiş her dilde sayfa başlığındaki değişikliği izler.
+Eklentinin eklediği menü bağlantısı, *Yönlendirme Menüleri*'nde adı değiştirilmemiş her dilde sayfa başlığındaki değişikliği izler.
 
 ## Gizlilik
 

@@ -17,6 +17,7 @@
  *   articleRankings/<journalId>/build.lock           flock() target: one build at a time
  *   articleRankings/<journalId>/handoff.txt          time of the last build handed to "refresh"
  *   articleRankings/<journalId>/request.txt          "Refresh the cache now" asked, build not started yet
+ *   articleRankings/<journalId>/deferred.txt         build left to the next request (server answering one request at a time)
  *   articleRankings/<journalId>/lists/<key>.php     ready-to-render lists (evicted oldest first)
  *   articleRankings/<journalId>/lists/keep-<key>.php default lists and filter names (never evicted)
  *
@@ -156,7 +157,7 @@ class ArticleRankingsCache {
 	public function clearAll() {
 		$this->clearLists();
 		$dir = $this->getDir();
-		foreach (array('snapshot.php', 'meta.php', 'state.php', 'handoff.txt', 'request.txt') as $name) {
+		foreach (array('snapshot.php', 'meta.php', 'state.php', 'handoff.txt', 'request.txt', 'deferred.txt') as $name) {
 			@unlink($dir . DIRECTORY_SEPARATOR . $name);
 		}
 		foreach ((array) glob($dir . DIRECTORY_SEPARATOR . 'part-*') as $file) @unlink($file);
@@ -274,6 +275,26 @@ class ArticleRankingsCache {
 	 */
 	public function setHandoffTime($time) {
 		@file_put_contents($this->getDir() . DIRECTORY_SEPARATOR . 'handoff.txt', (string) (int) $time);
+	}
+
+	/**
+	 * @return int time a build was left to the next request (0: none)
+	 */
+	public function getDeferredTime() {
+		$file = $this->getDir() . DIRECTORY_SEPARATOR . 'deferred.txt';
+		return is_file($file) ? (int) @file_get_contents($file) : 0;
+	}
+
+	/**
+	 * @param int $time 0 removes the mark
+	 */
+	public function setDeferredTime($time) {
+		$file = $this->getDir() . DIRECTORY_SEPARATOR . 'deferred.txt';
+		if ($time) {
+			@file_put_contents($file, (string) (int) $time);
+		} else {
+			@unlink($file);
+		}
 	}
 
 	/**

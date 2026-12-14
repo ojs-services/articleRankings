@@ -197,7 +197,6 @@ class ArticleRankingsPresenter {
 			'showTabs'    => count($tabs) > 1,
 			'tab'         => $tab,
 			'tabLabel'    => __('plugins.generic.articleRankings.tab.' . $tab),
-			'unit'        => __('plugins.generic.articleRankings.unit.' . $tab),
 			'valueHeading' => __('plugins.generic.articleRankings.col.value.' . $tab),
 			'periods'     => $periods,
 			'period'      => $query['period'],
@@ -241,6 +240,11 @@ class ArticleRankingsPresenter {
 			'barValue'  => $maxValue ? round($row['value'] / $maxValue * 100, 1) : 0,
 			'trend'     => self::trendPoints($row['trend'], 96, 28),
 			'increase'  => $row['increase'] !== null ? self::formatNumber($row['increase']) : '',
+			'unit'      => self::countText('plugins.generic.articleRankings.unit.' . $tab, $row['value']),
+			'split'     => __('plugins.generic.articleRankings.split', array(
+				'views'     => self::countText('plugins.generic.articleRankings.count.views', $row['views'], array('count' => self::formatNumber($row['views']))),
+				'downloads' => self::countText('plugins.generic.articleRankings.count.downloads', $row['downloads'], array('count' => self::formatNumber($row['downloads']))),
+			)),
 		);
 
 		// 30-day growth (cards): views + downloads, last 30 vs previous 30 days.
@@ -264,10 +268,10 @@ class ArticleRankingsPresenter {
 					'label' => __('plugins.generic.articleRankings.move.newLabel'));
 			} elseif ($row['move'] > 0) {
 				$out['move'] = array('dir' => 'up', 'text' => '▲ ' . $row['move'],
-					'label' => __('plugins.generic.articleRankings.move.upLabel', array('places' => $row['move'])));
+					'label' => self::countText('plugins.generic.articleRankings.move.upLabel', $row['move'], array('places' => $row['move'])));
 			} elseif ($row['move'] < 0) {
 				$out['move'] = array('dir' => 'down', 'text' => '▼ ' . abs($row['move']),
-					'label' => __('plugins.generic.articleRankings.move.downLabel', array('places' => abs($row['move']))));
+					'label' => self::countText('plugins.generic.articleRankings.move.downLabel', abs($row['move']), array('places' => abs($row['move']))));
 			} else {
 				$out['move'] = array('dir' => 'same', 'text' => '=',
 					'label' => __('plugins.generic.articleRankings.move.sameLabel'));
@@ -356,6 +360,20 @@ class ArticleRankingsPresenter {
 		$locale = AppLocale::getLocale();
 		$sep = (strpos($locale, 'en') === 0) ? ',' : '.';
 		return number_format((int) $n, 0, ',', $sep);
+	}
+
+	/**
+	 * Translation of a text with a count in it: the key followed by ".one"
+	 * when the count is exactly one (English and Spanish use the singular
+	 * there; Turkish gives both keys the same text).
+	 *
+	 * @param string $key
+	 * @param int|float $count
+	 * @param array $params
+	 * @return string
+	 */
+	public static function countText($key, $count, $params = array()) {
+		return __($key . ((int) $count === 1 ? '.one' : ''), $params);
 	}
 
 	/**

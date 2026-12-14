@@ -27,7 +27,10 @@ msgid "plugins.generic.articleRankings.navMenuItem.description"
 msgstr "En çok okunan, en çok indirilen ve yükselen makaleler sayfasına bağlantı."
 
 msgid "plugins.generic.articleRankings.building"
-msgstr "Sıralamalar hazırlanıyor. Lütfen birkaç saniye sonra sayfayı yenileyin."
+msgstr "Sıralamalar hazırlanıyor. Sayfa birazdan kendiliğinden yenilenecek."
+
+msgid "plugins.generic.articleRankings.manage.building"
+msgstr "Sıralamalar hazırlanıyor. Görmek için birkaç saniye sonra bu sayfayı yenileyin."
 
 msgid "plugins.generic.articleRankings.empty"
 msgstr "Bu seçim için henüz kullanım kaydı yok."
@@ -63,6 +66,18 @@ msgid "plugins.generic.articleRankings.unit.total"
 msgstr "okunma ve indirme"
 
 msgid "plugins.generic.articleRankings.unit.rising"
+msgstr "son 30 günde"
+
+msgid "plugins.generic.articleRankings.unit.read.one"
+msgstr "okunma"
+
+msgid "plugins.generic.articleRankings.unit.download.one"
+msgstr "indirme"
+
+msgid "plugins.generic.articleRankings.unit.total.one"
+msgstr "okunma ve indirme"
+
+msgid "plugins.generic.articleRankings.unit.rising.one"
 msgstr "son 30 günde"
 
 msgid "plugins.generic.articleRankings.col.rank"
@@ -147,7 +162,19 @@ msgid "plugins.generic.articleRankings.note.movement"
 msgstr "Oklar, önceki döneme göre sıra değişimini gösterir."
 
 msgid "plugins.generic.articleRankings.split"
-msgstr "{$views} okunma · {$downloads} indirme"
+msgstr "{$views} · {$downloads}"
+
+msgid "plugins.generic.articleRankings.count.views"
+msgstr "{$count} okunma"
+
+msgid "plugins.generic.articleRankings.count.views.one"
+msgstr "{$count} okunma"
+
+msgid "plugins.generic.articleRankings.count.downloads"
+msgstr "{$count} indirme"
+
+msgid "plugins.generic.articleRankings.count.downloads.one"
+msgstr "{$count} indirme"
 
 msgid "plugins.generic.articleRankings.legend.views"
 msgstr "Okunma"
@@ -180,6 +207,12 @@ msgid "plugins.generic.articleRankings.move.upLabel"
 msgstr "{$places} sıra yükseldi"
 
 msgid "plugins.generic.articleRankings.move.downLabel"
+msgstr "{$places} sıra düştü"
+
+msgid "plugins.generic.articleRankings.move.upLabel.one"
+msgstr "{$places} sıra yükseldi"
+
+msgid "plugins.generic.articleRankings.move.downLabel.one"
 msgstr "{$places} sıra düştü"
 
 msgid "plugins.generic.articleRankings.move.sameLabel"
@@ -239,6 +272,9 @@ msgstr "Önbelleği şimdi yenile"
 msgid "plugins.generic.articleRankings.manage.status"
 msgstr "Son yenileme: {$updated} · kullanımı olan {$articles} makale · {$ms} ms'de hazırlandı · sonraki yenileme {$next} sonrasında."
 
+msgid "plugins.generic.articleRankings.manage.status.one"
+msgstr "Son yenileme: {$updated} · kullanımı olan {$articles} makale · {$ms} ms'de hazırlandı · sonraki yenileme {$next} sonrasında."
+
 msgid "plugins.generic.articleRankings.manage.view"
 msgstr "Görünüm"
 
@@ -270,13 +306,13 @@ msgid "plugins.generic.articleRankings.manage.pageTitle"
 msgstr "Sayfa başlığı"
 
 msgid "plugins.generic.articleRankings.manage.menu"
-msgstr "Gezinti menüsü"
+msgstr "Yönlendirme menüsü"
 
 msgid "plugins.generic.articleRankings.manage.autoMenu"
 msgstr "Birincil menüye bağlantı ekle"
 
 msgid "plugins.generic.articleRankings.manage.autoMenu.help"
-msgstr "Açarsanız bağlantı birincil menünün sonuna bir kez eklenir. \"Makale Sıralamaları\" menü öğesi türü Gezinti Menüleri'nde her zaman hazırdır."
+msgstr "Açarsanız bağlantı birincil menünün sonuna bir kez eklenir. \"Makale Sıralamaları\" yönlendirme menü türü, Yönlendirme Menüleri'nde her zaman seçilebilir."
 
 msgid "plugins.generic.articleRankings.manage.menuPresent"
 msgstr "Birincil menüde bu sayfaya bağlantı var."
@@ -285,7 +321,7 @@ msgid "plugins.generic.articleRankings.manage.menuAbsent"
 msgstr "Birincil menüde bu sayfaya henüz bağlantı yok."
 
 msgid "plugins.generic.articleRankings.manage.menusLink"
-msgstr "Gezinti menülerine git"
+msgstr "Yönlendirme Menüleri'ne git"
 
 msgid "plugins.generic.articleRankings.manage.cache"
 msgstr "Önbellek"
@@ -330,6 +366,9 @@ msgid "plugins.generic.articleRankings.manage.saved"
 msgstr "Makale Sıralamaları ayarları kaydedildi."
 
 msgid "plugins.generic.articleRankings.manage.rebuilt"
+msgstr "Önbellek yenilendi: kullanımı olan {$articles} makale, {$ms} ms."
+
+msgid "plugins.generic.articleRankings.manage.rebuilt.one"
 msgstr "Önbellek yenilendi: kullanımı olan {$articles} makale, {$ms} ms."
 
 msgid "plugins.generic.articleRankings.manage.rebuildNotStarted"

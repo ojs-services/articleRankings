@@ -17,7 +17,7 @@
 					{if $row.authors}{$row.authors|escape}{/if}{if $row.authors && $row.issue} · {/if}{if $row.issue}{$row.issue|escape}{/if}
 				</div>
 				<div class="arnk-ed-figures">
-					<span class="arnk-value">{$row.value|escape} {$arnk.unit|escape}</span>
+					<span class="arnk-value">{$row.value|escape} {$row.unit|escape}</span>
 					{if $row.move}
 						<span class="arnk-move arnk-move-{$row.move.dir|escape}" title="{$row.move.label|escape}">
 							<span aria-hidden="true">{$row.move.text|escape}</span>

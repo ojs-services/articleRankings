@@ -27,7 +27,10 @@ msgid "plugins.generic.articleRankings.navMenuItem.description"
 msgstr "Link to the page of most read, most downloaded and rising articles."
 
 msgid "plugins.generic.articleRankings.building"
-msgstr "The rankings are being prepared. Please reload the page in a few seconds."
+msgstr "The rankings are being prepared. This page reloads itself shortly."
+
+msgid "plugins.generic.articleRankings.manage.building"
+msgstr "The rankings are being prepared. Reload this page in a few seconds to see them."
 
 msgid "plugins.generic.articleRankings.empty"
 msgstr "No usage has been recorded for this selection yet."
@@ -63,6 +66,18 @@ msgid "plugins.generic.articleRankings.unit.total"
 msgstr "views and downloads"
 
 msgid "plugins.generic.articleRankings.unit.rising"
+msgstr "in the last 30 days"
+
+msgid "plugins.generic.articleRankings.unit.read.one"
+msgstr "view"
+
+msgid "plugins.generic.articleRankings.unit.download.one"
+msgstr "download"
+
+msgid "plugins.generic.articleRankings.unit.total.one"
+msgstr "view or download"
+
+msgid "plugins.generic.articleRankings.unit.rising.one"
 msgstr "in the last 30 days"
 
 msgid "plugins.generic.articleRankings.col.rank"
@@ -147,7 +162,19 @@ msgid "plugins.generic.articleRankings.note.movement"
 msgstr "Arrows show the change of rank against the previous period."
 
 msgid "plugins.generic.articleRankings.split"
-msgstr "{$views} views · {$downloads} downloads"
+msgstr "{$views} · {$downloads}"
+
+msgid "plugins.generic.articleRankings.count.views"
+msgstr "{$count} views"
+
+msgid "plugins.generic.articleRankings.count.views.one"
+msgstr "{$count} view"
+
+msgid "plugins.generic.articleRankings.count.downloads"
+msgstr "{$count} downloads"
+
+msgid "plugins.generic.articleRankings.count.downloads.one"
+msgstr "{$count} download"
 
 msgid "plugins.generic.articleRankings.legend.views"
 msgstr "Views"
@@ -181,6 +208,12 @@ msgstr "Up {$places} places"
 
 msgid "plugins.generic.articleRankings.move.downLabel"
 msgstr "Down {$places} places"
+
+msgid "plugins.generic.articleRankings.move.upLabel.one"
+msgstr "Up {$places} place"
+
+msgid "plugins.generic.articleRankings.move.downLabel.one"
+msgstr "Down {$places} place"
 
 msgid "plugins.generic.articleRankings.move.sameLabel"
 msgstr "Same place"
@@ -239,6 +272,9 @@ msgstr "Refresh the cache now"
 msgid "plugins.generic.articleRankings.manage.status"
 msgstr "Last refreshed: {$updated} · {$articles} articles with usage · built in {$ms} ms · next refresh after {$next}."
 
+msgid "plugins.generic.articleRankings.manage.status.one"
+msgstr "Last refreshed: {$updated} · {$articles} article with usage · built in {$ms} ms · next refresh after {$next}."
+
 msgid "plugins.generic.articleRankings.manage.view"
 msgstr "Layout"
 
@@ -276,7 +312,7 @@ msgid "plugins.generic.articleRankings.manage.autoMenu"
 msgstr "Add a link to the primary menu"
 
 msgid "plugins.generic.articleRankings.manage.autoMenu.help"
-msgstr "If you switch this on, the link is added once to the end of the primary menu. The menu item type \"Article Rankings\" is always available in Navigation Menus."
+msgstr "If you switch this on, the link is added once to the end of the primary menu. The Navigation Menu Type \"Article Rankings\" is always available under Settings › Website › Setup › Navigation."
 
 msgid "plugins.generic.articleRankings.manage.menuPresent"
 msgstr "The primary menu has a link to this page."
@@ -285,7 +321,7 @@ msgid "plugins.generic.articleRankings.manage.menuAbsent"
 msgstr "The primary menu has no link to this page yet."
 
 msgid "plugins.generic.articleRankings.manage.menusLink"
-msgstr "Go to Navigation Menus"
+msgstr "Open the Navigation settings"
 
 msgid "plugins.generic.articleRankings.manage.cache"
 msgstr "Cache"
@@ -331,6 +367,9 @@ msgstr "Article Rankings settings saved."
 
 msgid "plugins.generic.articleRankings.manage.rebuilt"
 msgstr "Cache refreshed: {$articles} articles with usage, {$ms} ms."
+
+msgid "plugins.generic.articleRankings.manage.rebuilt.one"
+msgstr "Cache refreshed: {$articles} article with usage, {$ms} ms."
 
 msgid "plugins.generic.articleRankings.manage.rebuildNotStarted"
 msgstr "The refresh did not start. Try \"Refresh the cache now\" again in a moment."
